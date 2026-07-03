@@ -51,6 +51,7 @@ By dimension:
 - **Screenshot**: `dashboard-desktop.png`
 - **Issue**: <what's wrong, concretely>
 - **Fix**: <the specific change>
+- **Verified**: <how the refutation attempt failed — workflow.md §3>
 
 ### 🟡 [S3] <title> — <surface> · <dimension>
 - **Screenshot**: `users-desktop.png`
@@ -85,6 +86,9 @@ By dimension:
 - **Fix is mandatory and specific** — a reviewer who can't say the fix hasn't
   finished analysing.
 - **Strengths are mandatory** — an all-red report is not trustworthy.
+- **Every S4 carries a Verified line** — how the refutation attempt failed
+  (workflow.md §3). No Verified line → not provable from pixels: cap at S3
+  and list it under "Needs a live / automated check".
 - **State coverage gaps** — what you didn't review, and what needs axe/live.
 - Use the severity emoji set 🔴 S4 / 🟡 S3 / 🟢 S2 / 🟢 S1 (the rubric in
   `dimensions.md`); the `[S*]` label keeps S2/S1 distinct.

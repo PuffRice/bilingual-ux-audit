@@ -109,6 +109,25 @@ coverage, dark patterns, error-message quality, journey coherence, cognitive
 load — anything language- or structure-based. Flag the lost categories as
 "needs live / image-capable pass" in the report.
 
+### S4 refutation pass (before Report)
+
+Before any S4 headlines the report, actively try to disprove it: transient
+mid-load state? capture artifact (unloaded font, clipping)? state mismatch
+(an error page shot as a normal state)? contradicted on a sibling
+viewport/surface? If proving it needs DOM/live access, move it to "Needs a
+live / automated check" and cap it at S3 pending verification. Survivors
+carry a one-line `Verified: <how the refutation failed>` — the report
+template requires it on every S4.
+
+### Fan-out for large shot sets
+
+When the host supports subagents and the set is large, fan out per surface
+or per dimension group, dispatching all briefs in a single response. Each
+brief must be self-contained: the image paths, the `dimensions.md` sections
+to load, the finding-row format above, and "return rows only, modify
+nothing". Cross-surface consistency checks stay in the orchestrator — they
+need all surfaces.
+
 ## 4 · Report
 
 Goal: a report the user can act on immediately.

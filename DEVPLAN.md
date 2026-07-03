@@ -577,7 +577,7 @@ three concrete public MCPs are suggested as fallback options.
 
 ## v0.6 — Superpowers-derived hardening
 
-### M25: Analyze hardening — S4 refutation pass, self-contained fan-out briefs
+### M25: Analyze hardening — S4 refutation pass, self-contained fan-out briefs ✅
 
 **Why:** Nothing verifies a severity-4 before it headlines the report: a
 mid-load capture, a clipped viewport, or a state mismatch can masquerade as a
@@ -604,11 +604,11 @@ rows only, modify nothing"), dispatched in a single response; cross-surface
 consistency checks stay in the orchestrator (they need all surfaces).
 
 **Tasks:**
-- [ ] workflow.md §3: S4 refutation pass (disproof checklist, live-gated downgrade to S3, verified line)
-- [ ] report-template.md: **Verified** line on S4 entries + convention bullet
-- [ ] workflow.md §3: fan-out briefs (self-contained, single-response dispatch, cross-surface stays central)
-- [ ] Test: sample — a report containing an S4 without its Verified line fails the template conventions
-- [ ] Commit & push
+- [x] workflow.md §3: S4 refutation pass (disproof checklist, live-gated downgrade to S3, verified line)
+- [x] report-template.md: **Verified** line on S4 entries + convention bullet
+- [x] workflow.md §3: fan-out briefs (self-contained, single-response dispatch, cross-surface stays central)
+- [x] Test: sample — a report containing an S4 without its Verified line fails the template conventions
+- [x] Commit & push
 
 **Done when:** An S4 cannot appear in a report without its Verified line;
 fan-out guidance present in §3.
@@ -620,6 +620,14 @@ headings) before or together with this milestone. M25 edits the current
 committed text. *(Update 2026-07-03: bookkeeping reconciled.)*
 **Execute after M27** — M27 realigns the emoji set in the same
 report-template conventions list this milestone extends.
+
+Done 2026-07-03, after M27 as planned. **IDD fallback** for this milestone:
+the Test task is a sample/judgment check on doc content with no runnable
+red-first harness, so per the TDD playbook it ran implement-then-verify.
+Verified: sample S4 entry without a `**Verified**:` line violates the new
+"Every S4 carries a Verified line" convention (cap-at-S3 + move to
+live-check consequence stated); refutation pass and fan-out subsections
+land at the end of workflow.md §3, before the Report phase.
 
 ### M26: Findings handoff — hypotheses not directives, re-capture verification, accepted baseline
 
