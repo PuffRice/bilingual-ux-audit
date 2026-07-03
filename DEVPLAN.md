@@ -695,7 +695,7 @@ green after). Legend landed as one line appended to the preamble's
 pixels-can't-prove paragraph (`dimensions.md:10`), preceding all 7 `⚠ live
 check` uses. Root README/install.sh swept clean too.
 
-### M28: install.sh --check — exclude the installer's own marker
+### M28: install.sh --check — exclude the installer's own marker ✅
 
 **Why:** `install.sh` writes `.installed-from` into the destination
 (line 112) and `--check` does a bare `diff -r` (line 158), so a normal
@@ -708,9 +708,14 @@ directions: fresh install → `--check` exits 0; a hand-edited deployed file
 → DRIFT reported, exit 1.
 
 **Tasks:**
-- [ ] install.sh: exclude `.installed-from` from the drift diff
-- [ ] Test: manual — fresh install then `--check` exits 0; modified deployed file → exit 1
-- [ ] Commit & push
+- [x] install.sh: exclude `.installed-from` from the drift diff
+- [x] Test: manual — fresh install then `--check` exits 0; modified deployed file → exit 1
+- [x] Commit & push
 
 **Done when:** `--check` passes on a fresh install and still catches a
 hand-edited deployed file.
+
+**Notes:** Done 2026-07-03 (TDD — red run recorded: fresh install +
+`--check` exited 1 on `.installed-from` before the fix). Verified both
+directions against `~/.claude/skills/uxui-audit`: fresh → 0, appended line
+to deployed SKILL.md → DRIFT + 1, reinstalled → 0.

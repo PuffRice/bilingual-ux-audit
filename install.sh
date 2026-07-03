@@ -155,7 +155,7 @@ AGENTS
 check_copy() {  # <dest> <label>
     local dest="$1" label="$2"
     if [ ! -d "$dest" ]; then echo "DRIFT: $label not installed at $dest"; return 1; fi
-    local out; out="$(diff -r "$SRC_ROOT" "$dest" 2>&1)" || true
+    local out; out="$(diff -r --exclude=.installed-from "$SRC_ROOT" "$dest" 2>&1)" || true
     if [ -n "$out" ]; then echo "DRIFT: $label at $dest differs from source:"; echo "$out" | head -10; return 1; fi
     echo "OK: $label matches the source tree ($dest)"; return 0
 }
