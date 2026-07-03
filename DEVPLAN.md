@@ -297,7 +297,7 @@ and the installer should target claude/codex/opencode/gemini/agents.
 
 ## v0.3 — D13 Performance Perception + D8 Form UX
 
-### M14: Add Performance Perception and Form UX
+### M14: Add Performance Perception and Form UX ✅
 
 **Why:** Two gaps vs the state of the art: no dimension audits perceived
 performance (skeleton quality, layout shift, optimistic UI, loading UX), and
@@ -324,6 +324,12 @@ timing, smart defaults). Morville's UX Honeycomb added as unifying meta-lens.
 
 **Done when:** `dimensions.md` lists 13 dimensions; all counts match across
 SKILL.md, README, report-template, workflow.
+
+**Notes:** Heading marker reconciled 2026-07-03 (shipped in `2a562b4`).
+The "Morville Honeycomb in intro" artifact was later deliberately removed
+by the v0.4 compression (`d7dd78d`, M21 preamble cut): it was a conceptual
+meta-lens, not an operational check — the 13 dimensions already cover its
+facets as concrete checks. Superseded; not re-added.
 
 ---
 
@@ -386,20 +392,22 @@ uxui-audit already uses 0–4.
 
 ### M19: Clarify ambiguous cross-reference notation in dimensions.md
 
-**Why:** `dimensions.md:399` says *"Usability §4 consistency, Content §i18n,
-or Journey §9"*. "§4" here refers to Nielsen heuristic #4 (Consistency &
+**Why:** (line refs updated 2026-07-03 after the v0.4 compression)
+`dimensions.md:353` says *"Usability §4 consistency, Content §i18n, or
+Journey §9"*. "§4" here refers to Nielsen heuristic #4 (Consistency &
 standards) inside Usability (§1), but the surrounding text uses the same
 §N notation for top-level dimension groups (e.g. §4 = Content & Language).
-The §4 in "Usability §4 consistency" is ambiguous — a reader following the
-§N convention will map it to the wrong dimension group.
+The same overload lives in `workflow.md:67` — *"Usability §4, Content §4
+(i18n)"* uses both meanings of §4 in one sentence.
 
-**Approach:** Rewrite the phrase to avoid §N notation for Nielsen sub-items.
-Use e.g. *"Usability heuristic 4 (consistency)"* or similar unambiguous
-wording.
+**Approach:** Rewrite the phrases to avoid §N notation for Nielsen
+sub-items. Use e.g. *"Usability heuristic 4 (consistency)"* or similar
+unambiguous wording.
 
 **Tasks:**
-- [ ] Clarify the cross-reference in `uxui-audit/dimensions.md` line 399 to avoid §4 ambiguity
-- [ ] Verify the rest of the file for similar §N-overloading issues
+- [ ] Clarify the cross-reference in `uxui-audit/dimensions.md` (~line 353) to avoid §4 ambiguity
+- [ ] Fix the double-meaning §4 sentence in `uxui-audit/workflow.md` (~line 67)
+- [ ] Verify both files for similar §N-overloading issues
 - [ ] Commit & push
 
 **Done when:** The cross-reference notation is unambiguous and §N always
@@ -414,7 +422,10 @@ and verbose prose. Same concepts, same behavior, fewer tokens.
 
 Recommended order: M20 → M21 → M22 → M23.
 
-### M20: Deduplicate across files — severity rubric, honesty rules, pixel limits
+> Shipped in commit `d7dd78d`; checkboxes reconciled 2026-07-03 after the
+> review verified each Done-when mechanically.
+
+### M20: Deduplicate across files — severity rubric, honesty rules, pixel limits ✅
 
 **Why:** The 0-4 severity rubric is defined in full in SKILL.md, dimensions.md,
 and report-template.md. Honesty rules ("cite a screenshot, concrete fix,
@@ -433,17 +444,21 @@ identical phrasing. Each duplicate costs tokens on every invocation.
   in dimensions.md).
 
 **Tasks:**
-- [ ] SKILL.md: replace severity rubric with 1-line reference to dimensions.md
-- [ ] report-template.md: replace severity rubric with 1-line reference
-- [ ] SKILL.md: replace honesty rules with 1-line reference to report-template.md
-- [ ] dimensions.md: remove per-dimension pixel-limit repeats (10 occurrences)
-- [ ] capture.md: remove pixel-cant-prove section, point to dimensions.md
-- [ ] workflow.md: remove "UX depth" reminder
-- [ ] Commit & push
+- [x] SKILL.md: replace severity rubric with 1-line reference to dimensions.md
+- [x] report-template.md: replace severity rubric with 1-line reference
+- [x] SKILL.md: replace honesty rules with 1-line reference to report-template.md
+- [x] dimensions.md: remove per-dimension pixel-limit repeats (10 occurrences)
+- [x] capture.md: remove pixel-cant-prove section, point to dimensions.md
+- [x] workflow.md: remove "UX depth" reminder
+- [x] Commit & push
 
 **Done when:** Each concept defined exactly once; cross-references resolve correctly.
 
-### M21: Compress verbose sections — preamble, heuristics, jargon, dark patterns
+**Notes:** Reconciled 2026-07-03. Loose end found in review: the planned
+"⚠ = pixels can't prove (see preamble)" legend never landed — the ⚠ marker
+is used 7× in dimensions.md without a definition. Closed by M27.
+
+### M21: Compress verbose sections — preamble, heuristics, jargon, dark patterns ✅
 
 **Why:** SKILL.md preamble is a 15-line monologue of prior-art citations.
 Nielsen 10 heuristics are 27 lines of prose where single-line descriptions
@@ -461,16 +476,16 @@ the most token-dense sections.
 - Compress trigger keywords from 5 lines to 3.
 
 **Tasks:**
-- [ ] Compress SKILL.md preamble
-- [ ] Compress Nielsen 10 heuristics to 1-line each
-- [ ] Compress jargon checklist + dark patterns list
-- [ ] Remove rhetorical question intros from §7-§13
-- [ ] Compress trigger keywords
-- [ ] Commit & push
+- [x] Compress SKILL.md preamble
+- [x] Compress Nielsen 10 heuristics to 1-line each
+- [x] Compress jargon checklist + dark patterns list
+- [x] Remove rhetorical question intros from §7-§13
+- [x] Compress trigger keywords
+- [x] Commit & push
 
 **Done when:** Same information density, 25% fewer tokens in the compressed sections.
 
-### M22: Compress SKILL.md phases summary
+### M22: Compress SKILL.md phases summary ✅
 
 **Why:** The 5 phases are summarized in SKILL.md (25 lines) and fully detailed
 in workflow.md (103 lines). The SKILL.md summary is verbose enough to be a
@@ -480,12 +495,12 @@ mini-workflow.
 phase name + 1 sentence. "Detail: `workflow.md`".
 
 **Tasks:**
-- [ ] Compress phases section in SKILL.md
-- [ ] Commit & push
+- [x] Compress phases section in SKILL.md
+- [x] Commit & push
 
 **Done when:** SKILL.md phases section is a quick-reference, not a mini-playbook.
 
-### M23: Trim READMEs
+### M23: Trim READMEs ✅
 
 **Why:** README contains redundant install instructions and dimension descriptions
 that duplicate SKILL.md.
@@ -495,9 +510,9 @@ detail table (point to SKILL.md). uxui-audit README: remove content that
 duplicates agentskills.io standard info.
 
 **Tasks:**
-- [ ] Compress top-level `README.md`
-- [ ] Compress `uxui-audit/README.md` (if exists)
-- [ ] Commit & push
+- [x] Compress top-level `README.md`
+- [x] Compress `uxui-audit/README.md` (if exists — it doesn't; no-op)
+- [x] Commit & push
 
 **Done when:** READMEs convey same information with fewer words.
 
@@ -505,7 +520,7 @@ duplicates agentskills.io standard info.
 
 ## v0.5 — Non-multimodal fallback documentation
 
-### M24: Document non-multimodal fallback for Analyze phase
+### M24: Document non-multimodal fallback for Analyze phase ✅
 
 **Why:** The skill currently says "needs an image-capable agent" and the
 Analyze phase says "Read every screenshot (the agent's image input)". If the
@@ -554,7 +569,7 @@ so the audit still works — with honest caveats about the quality loss.
       multimodal requirement + MCP fallback
 - [x] `capture.md`: add brief cross-reference note pointing to
       `workflow.md` Analyze fallback
-- [ ] Commit & push
+- [x] Commit & push (shipped in `0417601` + `ee92bdd`; box reconciled 2026-07-03)
 
 **Done when:** A non-multimodal agent reading the skill knows exactly how
 to analyze screenshots via an MCP; the quality-loss caveats are explicit;
@@ -602,7 +617,9 @@ fan-out guidance present in §3.
 (`d7dd78d`, `0417601`, `ee92bdd`) even though several checkboxes still show
 unchecked — reconcile that bookkeeping (verify each Done-when, tick, mark
 headings) before or together with this milestone. M25 edits the current
-committed text.
+committed text. *(Update 2026-07-03: bookkeeping reconciled.)*
+**Execute after M27** — M27 realigns the emoji set in the same
+report-template conventions list this milestone extends.
 
 ### M26: Findings handoff — hypotheses not directives, re-capture verification, accepted baseline
 
@@ -637,3 +654,58 @@ filter step.
 **Done when:** The report template ships the handoff protocol; the sample
 accepted finding is filtered out; re-capture is documented as the per-fix
 verification.
+
+## v0.7 — Review findings (2026-07-03)
+
+Defects found by the cross-skill review of 2026-07-03.
+
+Recommended order: M27 → M28 → then M25 → M26 (M27 rewrites the
+conventions list M25 extends).
+
+### M27: Report severity emoji — one set, aligned to the rubric
+
+**Why:** `report-template.md` renders severities as 🔴S4/🟠S3/🟡S2/⚪S1
+while `dimensions.md` and `SKILL.md` use the unified 4🔴/3🟡/1-2🟢 — so 🟡
+means Major (3) in the rubric but Minor (2) in the report the user actually
+reads, and M18's Done-when ("same 0–4 + emoji convention as tech-audit") is
+unmet exactly where it matters most. Two adjacent review nits live in the
+same files: the ⚠ pixels-can't-prove marker is used 7× in dimensions.md but
+the legend M20 planned never landed, and report-template still names
+"/devplan TDD", a renamed command.
+
+**Approach:** Align `report-template.md` to the rubric set: finding-example
+headings and the conventions bullet become 🔴 S4 / 🟡 S3 / 🟢 S2 / 🟢 S1
+(the `[S*]` labels keep S2/S1 distinguishable; within-severity grouping
+does the rest). Add the one-line ⚠ legend to the `dimensions.md` preamble
+("⚠ = pixels can't prove — needs axe/live"). Update the handoff example to
+`/forge-flow TDD`. Completes M18's Done-when; must run before M25.
+
+**Tasks:**
+- [ ] report-template.md: emoji set aligned to 4🔴/3🟡/1-2🟢 (example findings + conventions bullet)
+- [ ] dimensions.md preamble: add the ⚠ legend line
+- [ ] report-template.md: `/devplan TDD` → `/forge-flow TDD`
+- [ ] Test: grep — no 🟠/⚪ severity marker anywhere in the payload; ⚠ resolves to the preamble legend
+- [ ] Commit & push
+
+**Done when:** One emoji set across the payload, identical to tech-audit's;
+⚠ defined once in the preamble; the stale command name is gone.
+
+### M28: install.sh --check — exclude the installer's own marker
+
+**Why:** `install.sh` writes `.installed-from` into the destination
+(line 112) and `--check` does a bare `diff -r` (line 158), so a normal
+install always reports DRIFT and exits 1 — the check can never pass, which
+masks real drift instead of catching it.
+
+**Approach:** Exclude the marker from the comparison
+(`diff -r --exclude=.installed-from`) in the check path. Verify both
+directions: fresh install → `--check` exits 0; a hand-edited deployed file
+→ DRIFT reported, exit 1.
+
+**Tasks:**
+- [ ] install.sh: exclude `.installed-from` from the drift diff
+- [ ] Test: manual — fresh install then `--check` exits 0; modified deployed file → exit 1
+- [ ] Commit & push
+
+**Done when:** `--check` passes on a fresh install and still catches a
+hand-edited deployed file.
