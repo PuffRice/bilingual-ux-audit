@@ -89,6 +89,17 @@ By dimension:
 - **Every S4 carries a Verified line** — how the refutation attempt failed
   (workflow.md §3). No Verified line → not provable from pixels: cap at S3
   and list it under "Needs a live / automated check".
+
+## Handoff protocol (for whoever fixes)
+
+Findings are hypotheses, not directives. Verify each against the live app
+before changing code. Fix **one at a time**; after each fix, re-capture the
+same `<surface>-<viewport>[-<state>]` shot and compare — the visual
+red→green (workflow.md §5). Disagreement → reject **with evidence** (cite
+the screenshot or live behavior), never skip silently. Record every
+outcome: accepted trade-offs and rejections go to
+`.uxui-audit/accepted.tsv` (workflow.md §3) so the next audit doesn't
+resurface them.
 - **State coverage gaps** — what you didn't review, and what needs axe/live.
 - Use the severity emoji set 🔴 S4 / 🟡 S3 / 🟢 S2 / 🟢 S1 (the rubric in
   `dimensions.md`); the `[S*]` label keeps S2/S1 distinct.

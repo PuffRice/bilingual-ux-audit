@@ -119,6 +119,16 @@ live / automated check" and cap it at S3 pending verification. Survivors
 carry a one-line `Verified: <how the refutation failed>` — the report
 template requires it on every S4.
 
+### Accepted-findings baseline
+
+`.uxui-audit/accepted.tsv` — a tracked dir, **not** the gitignored
+`.uxui-audit-runs/` — remembers accepted trade-offs: one row per finding,
+key = `surface␟dimension␟title-slug`, plus severity, reason, date, optional
+`revisit-by`. Filter findings against it before Report — a matching row
+stays out (report `suppressed: N` in the scope line); past its `revisit-by`
+date it resurfaces, flagged "revisit due". The handoff protocol's
+accepted/rejected records land here (see report-template.md).
+
 ### Fan-out for large shot sets
 
 When the host supports subagents and the set is large, fan out per surface
@@ -152,6 +162,10 @@ Goal: stop the top findings from regressing — in the user's own stack.
 - For each high-severity fix, suggest a regression guard using
   `regression-guards.md` (framework-agnostic): assert the corrected title text,
   assert a forbidden substring is absent, run axe for contrast/ARIA, etc.
+- Per-fix verification: after each fix, re-capture the same
+  `<surface>-<viewport>[-<state>]` shot and compare with the audit's — the
+  visual red→green. One fix at a time; batched fixes can't be verified
+  individually.
 - Offer to hand the prioritised fix list to a planning/TDD flow (e.g. a devplan
   skill) rather than fixing inline — keeps audit and remediation separated.
 

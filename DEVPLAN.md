@@ -629,7 +629,7 @@ Verified: sample S4 entry without a `**Verified**:` line violates the new
 live-check consequence stated); refutation pass and fan-out subsections
 land at the end of workflow.md §3, before the Report phase.
 
-### M26: Findings handoff — hypotheses not directives, re-capture verification, accepted baseline
+### M26: Findings handoff — hypotheses not directives, re-capture verification, accepted baseline ✅
 
 **Why:** The report hands a fix list to a devplan flow and stops — nothing
 tells the fixer how to consume it. Findings applied blindly or fixed in batch
@@ -653,15 +653,24 @@ re-capture as the per-fix guard alongside regression guards; §3: baseline
 filter step.
 
 **Tasks:**
-- [ ] report-template.md: Handoff protocol block (verify-first, one-at-a-time, re-capture red→green, reject-with-evidence)
-- [ ] workflow.md §3: accepted-findings baseline (`accepted.tsv` schema, filter step, revisit-by resurfacing)
-- [ ] workflow.md §5: re-capture guard per fix
-- [ ] Test: sample — a finding matching an `accepted.tsv` row does not reappear in the report unless `revisit-by` has passed
-- [ ] Commit & push
+- [x] report-template.md: Handoff protocol block (verify-first, one-at-a-time, re-capture red→green, reject-with-evidence)
+- [x] workflow.md §3: accepted-findings baseline (`accepted.tsv` schema, filter step, revisit-by resurfacing)
+- [x] workflow.md §5: re-capture guard per fix
+- [x] Test: sample — a finding matching an `accepted.tsv` row does not reappear in the report unless `revisit-by` has passed
+- [x] Commit & push
 
 **Done when:** The report template ships the handoff protocol; the sample
 accepted finding is filtered out; re-capture is documented as the per-fix
 verification.
+
+**Notes:** Done 2026-07-03. **IDD fallback** (same reason as M25: the Test
+is a sample walk of doc content, no red-first harness). Schema mirrors
+tech-audit's idiom exactly: key = `surface␟dimension␟title-slug` in one TSV
+column, then `severity⇥reason⇥date⇥revisit-by`. Sample walk verified both
+branches: matching row + no/future `revisit-by` → suppressed; past
+`revisit-by` (2026-06-15 < today) → resurfaced "revisit due"; unmatched →
+reported. `.gitignore`'s `.uxui-audit-runs/` pattern confirmed not to match
+the tracked `.uxui-audit/` dir.
 
 ## v0.7 — Review findings (2026-07-03)
 
