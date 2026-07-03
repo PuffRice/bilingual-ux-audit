@@ -350,7 +350,8 @@ Cross-refs: §3 (motion/animation for transition quality), §5 (loading states),
 For each surface, walk all thirteen groups (most will be ✅ — note those too).
 Don't invent problems; if a group is clean, say "clean" and move on.
 Cross-surface findings (e.g. an inconsistency between two screens) belong to
-Usability §4 consistency, Content §i18n, or Journey §9 — cite both screenshots.
+Usability §1 (Nielsen heuristic 4, consistency), Content & Language §4 (i18n),
+or Journey §9 — cite both screenshots.
 
 Groups 7–13 (IA, Interaction, Journey, Cognitive, Trust, Error, Performance)
 are the "UX depth" dimensions — they catch what a CSS/layout checker misses.

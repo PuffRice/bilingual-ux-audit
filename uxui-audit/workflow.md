@@ -64,7 +64,8 @@ Goal: honest, specific findings tied to screenshots.
   it as "needs axe/pa11y/live" rather than guessing pass/fail.
 - **Cross-surface checks**: compare screens for consistency (same concept named
   the same way, same button placement, same language). Cite both screenshots.
-  Cross-surface findings belong to Usability §4, Content §4 (i18n), or Journey §9.
+  Cross-surface findings belong to Usability §1 (Nielsen heuristic 4,
+  consistency), Content & Language §4 (i18n), or Journey §9.
 - Don't pad. A clean dimension is "clean".
 Output: a findings list (internal), each triageable.
 

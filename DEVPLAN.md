@@ -390,7 +390,7 @@ uxui-audit already uses 0–4.
 
 **Done when:** uxui-audit severity docs show the same 0–4 + emoji convention as tech-audit.
 
-### M19: Clarify ambiguous cross-reference notation in dimensions.md
+### M19: Clarify ambiguous cross-reference notation in dimensions.md ✅
 
 **Why:** (line refs updated 2026-07-03 after the v0.4 compression)
 `dimensions.md:353` says *"Usability §4 consistency, Content §i18n, or
@@ -405,13 +405,21 @@ sub-items. Use e.g. *"Usability heuristic 4 (consistency)"* or similar
 unambiguous wording.
 
 **Tasks:**
-- [ ] Clarify the cross-reference in `uxui-audit/dimensions.md` (~line 353) to avoid §4 ambiguity
-- [ ] Fix the double-meaning §4 sentence in `uxui-audit/workflow.md` (~line 67)
-- [ ] Verify both files for similar §N-overloading issues
-- [ ] Commit & push
+- [x] Clarify the cross-reference in `uxui-audit/dimensions.md` (~line 353) to avoid §4 ambiguity
+- [x] Fix the double-meaning §4 sentence in `uxui-audit/workflow.md` (~line 67)
+- [x] Verify both files for similar §N-overloading issues
+- [x] Commit & push
 
 **Done when:** The cross-reference notation is unambiguous and §N always
 refers to a top-level dimension group.
+
+**Notes:** Done 2026-07-03 (IDD — doc-wording milestone, no red-first
+harness). Both spots now read "Usability §1 (Nielsen heuristic 4,
+consistency), Content & Language §4 (i18n), or Journey §9". Sweep covered
+the whole payload: all other §N in dimensions.md already meant top-level
+groups; the "workflow.md §3/§5" phase refs M25/M26 had just added to
+report-template.md were normalized to "workflow.md Analyze/Guard" so §N
+carries exactly one meaning payload-wide.
 
 ---
 
