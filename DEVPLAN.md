@@ -559,3 +559,79 @@ so the audit still works — with honest caveats about the quality loss.
 **Done when:** A non-multimodal agent reading the skill knows exactly how
 to analyze screenshots via an MCP; the quality-loss caveats are explicit;
 three concrete public MCPs are suggested as fallback options.
+
+## v0.6 — Superpowers-derived hardening
+
+### M25: Analyze hardening — S4 refutation pass, self-contained fan-out briefs
+
+**Why:** Nothing verifies a severity-4 before it headlines the report: a
+mid-load capture, a clipped viewport, or a state mismatch can masquerade as a
+catastrophic finding — and S4s are what the user acts on first. tech-audit
+already refutes every 🔴 (its single biggest false-positive reducer);
+uxui-audit has no equivalent, so the two audit skills enforce different
+standards on the same severity. Large screenshot sets also get analyzed in a
+single context with no fan-out guidance. From `obra/superpowers`
+(verification-before-completion, dispatching-parallel-agents), mirrored on
+tech-audit's refutation pass.
+
+**Approach:** `workflow.md` §3 (Analyze), before Report: **refute every S4** —
+re-examine the screenshot actively trying to disprove the finding (transient
+mid-load state? capture artifact — unloaded font, clipping? state mismatch —
+an error page shot as a normal state? contradicted on a sibling
+viewport/surface?); if proving it needs DOM/live access, move it to "Needs a
+live check" and cap severity at 3 pending verification; survivors carry a
+one-line "verified: <how the refutation failed>". `report-template.md`: S4
+entries gain a **Verified** line; add the matching convention bullet. Also in
+`workflow.md` §3: when the host supports subagents and the shot set is large,
+fan out per surface or per dimension group — each brief self-contained (image
+paths, the `dimensions.md` sections to load, the finding-row format, "return
+rows only, modify nothing"), dispatched in a single response; cross-surface
+consistency checks stay in the orchestrator (they need all surfaces).
+
+**Tasks:**
+- [ ] workflow.md §3: S4 refutation pass (disproof checklist, live-gated downgrade to S3, verified line)
+- [ ] report-template.md: **Verified** line on S4 entries + convention bullet
+- [ ] workflow.md §3: fan-out briefs (self-contained, single-response dispatch, cross-surface stays central)
+- [ ] Test: sample — a report containing an S4 without its Verified line fails the template conventions
+- [ ] Commit & push
+
+**Done when:** An S4 cannot appear in a report without its Verified line;
+fan-out guidance present in §3.
+
+**Notes:** The v0.4 compression (M15–M23) and M24 are already committed
+(`d7dd78d`, `0417601`, `ee92bdd`) even though several checkboxes still show
+unchecked — reconcile that bookkeeping (verify each Done-when, tick, mark
+headings) before or together with this milestone. M25 edits the current
+committed text.
+
+### M26: Findings handoff — hypotheses not directives, re-capture verification, accepted baseline
+
+**Why:** The report hands a fix list to a devplan flow and stops — nothing
+tells the fixer how to consume it. Findings applied blindly or fixed in batch
+can't be verified individually (superpowers' receiving-code-review
+anti-patterns), and repeat audits resurface trade-offs the user already
+accepted, eroding trust in the report. tech-audit solves acceptance memory
+with `.tech-audit/accepted.tsv`; uxui-audit has no equivalent.
+
+**Approach:** `report-template.md`: add a short **Handoff protocol** block —
+findings are hypotheses: verify each against the live app before changing
+code; fix one at a time; after each fix re-capture the same
+`<surface>-<viewport>[-<state>]` shot and compare (the visual red→green);
+disagreement → reject with evidence (cite the screenshot or live behavior),
+never skip silently; record accepted/rejected findings. Acceptance memory:
+`.uxui-audit-runs/accepted.tsv` (key `surface␟dimension␟title-slug`, plus
+severity, reason, date, optional `revisit-by`); Analyze filters new findings
+against it and resurfaces entries past `revisit-by`. `workflow.md` §5:
+re-capture as the per-fix guard alongside regression guards; §3: baseline
+filter step.
+
+**Tasks:**
+- [ ] report-template.md: Handoff protocol block (verify-first, one-at-a-time, re-capture red→green, reject-with-evidence)
+- [ ] workflow.md §3: accepted-findings baseline (`accepted.tsv` schema, filter step, revisit-by resurfacing)
+- [ ] workflow.md §5: re-capture guard per fix
+- [ ] Test: sample — a finding matching an `accepted.tsv` row does not reappear in the report unless `revisit-by` has passed
+- [ ] Commit & push
+
+**Done when:** The report template ships the handoff protocol; the sample
+accepted finding is filtered out; re-capture is documented as the per-fix
+verification.
