@@ -7,7 +7,7 @@ the typical severity band. Walk every group over every surface. A finding =
 A screenshot proves *layout, content, colour, state*. It does **not** prove
 keyboard order, focus management, motion/animation, exact contrast ratios, ARIA,
 gesture behavior, or actual undo/recovery — for those, say so and route to a
-live/automated pass.
+live/automated pass. `⚠ live check` below marks the groups where this applies.
 
 ---
 

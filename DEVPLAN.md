@@ -662,7 +662,7 @@ Defects found by the cross-skill review of 2026-07-03.
 Recommended order: M27 → M28 → then M25 → M26 (M27 rewrites the
 conventions list M25 extends).
 
-### M27: Report severity emoji — one set, aligned to the rubric
+### M27: Report severity emoji — one set, aligned to the rubric ✅
 
 **Why:** `report-template.md` renders severities as 🔴S4/🟠S3/🟡S2/⚪S1
 while `dimensions.md` and `SKILL.md` use the unified 4🔴/3🟡/1-2🟢 — so 🟡
@@ -681,14 +681,19 @@ does the rest). Add the one-line ⚠ legend to the `dimensions.md` preamble
 `/forge-flow TDD`. Completes M18's Done-when; must run before M25.
 
 **Tasks:**
-- [ ] report-template.md: emoji set aligned to 4🔴/3🟡/1-2🟢 (example findings + conventions bullet)
-- [ ] dimensions.md preamble: add the ⚠ legend line
-- [ ] report-template.md: `/devplan TDD` → `/forge-flow TDD`
-- [ ] Test: grep — no 🟠/⚪ severity marker anywhere in the payload; ⚠ resolves to the preamble legend
-- [ ] Commit & push
+- [x] report-template.md: emoji set aligned to 4🔴/3🟡/1-2🟢 (example findings + conventions bullet)
+- [x] dimensions.md preamble: add the ⚠ legend line
+- [x] report-template.md: `/devplan TDD` → `/forge-flow TDD`
+- [x] Test: grep — no 🟠/⚪ severity marker anywhere in the payload; ⚠ resolves to the preamble legend
+- [x] Commit & push
 
 **Done when:** One emoji set across the payload, identical to tech-audit's;
 ⚠ defined once in the preamble; the stale command name is gone.
+
+**Notes:** Done 2026-07-03 (TDD — the grep checks ran red before the edits,
+green after). Legend landed as one line appended to the preamble's
+pixels-can't-prove paragraph (`dimensions.md:10`), preceding all 7 `⚠ live
+check` uses. Root README/install.sh swept clean too.
 
 ### M28: install.sh --check — exclude the installer's own marker
 

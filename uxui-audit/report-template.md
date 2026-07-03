@@ -52,13 +52,13 @@ By dimension:
 - **Issue**: <what's wrong, concretely>
 - **Fix**: <the specific change>
 
-### 🟠 [S3] <title> — <surface> · <dimension>
+### 🟡 [S3] <title> — <surface> · <dimension>
 - **Screenshot**: `users-desktop.png`
 - **Issue**: the page title shows the class name "Users Page"; the nav says
   "Utenti" → mixed language + leaked internal name (Content & Language).
 - **Fix**: set an Italian page title "Utenti".
 
-### 🟡 [S2] <title> — <surface> · <dimension>
+### 🟢 [S2] <title> — <surface> · <dimension>
 - ...
 
 ## Needs a live / automated check (not provable from a screenshot)
@@ -70,7 +70,7 @@ By dimension:
 
 ## Suggested next step
 - <e.g. "fix the S3/S4 set, then add the regression guards in
-  regression-guards.md", or "hand this list to /devplan TDD">
+  regression-guards.md", or "hand this list to /forge-flow TDD">
 ```
 
 ---
@@ -86,4 +86,5 @@ By dimension:
   finished analysing.
 - **Strengths are mandatory** — an all-red report is not trustworthy.
 - **State coverage gaps** — what you didn't review, and what needs axe/live.
-- Use the severity emoji set 🔴 S4 / 🟠 S3 / 🟡 S2 / ⚪ S1 for fast scanning.
+- Use the severity emoji set 🔴 S4 / 🟡 S3 / 🟢 S2 / 🟢 S1 (the rubric in
+  `dimensions.md`); the `[S*]` label keeps S2/S1 distinct.
