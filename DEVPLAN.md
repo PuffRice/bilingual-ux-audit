@@ -579,7 +579,7 @@ re-examine the screenshot actively trying to disprove the finding (transient
 mid-load state? capture artifact — unloaded font, clipping? state mismatch —
 an error page shot as a normal state? contradicted on a sibling
 viewport/surface?); if proving it needs DOM/live access, move it to "Needs a
-live check" and cap severity at 3 pending verification; survivors carry a
+live / automated check" and cap severity at 3 pending verification; survivors carry a
 one-line "verified: <how the refutation failed>". `report-template.md`: S4
 entries gain a **Verified** line; add the matching convention bullet. Also in
 `workflow.md` §3: when the host supports subagents and the shot set is large,
@@ -619,7 +619,9 @@ code; fix one at a time; after each fix re-capture the same
 `<surface>-<viewport>[-<state>]` shot and compare (the visual red→green);
 disagreement → reject with evidence (cite the screenshot or live behavior),
 never skip silently; record accepted/rejected findings. Acceptance memory:
-`.uxui-audit-runs/accepted.tsv` (key `surface␟dimension␟title-slug`, plus
+`.uxui-audit/accepted.tsv` — a tracked dir, NOT inside `.uxui-audit-runs/`,
+which is gitignored and holds ephemeral run artifacts — (key
+`surface␟dimension␟title-slug`, plus
 severity, reason, date, optional `revisit-by`); Analyze filters new findings
 against it and resurfaces entries past `revisit-by`. `workflow.md` §5:
 re-capture as the per-fix guard alongside regression guards; §3: baseline
