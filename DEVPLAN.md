@@ -744,3 +744,33 @@ hand-edited deployed file.
 `--check` exited 1 on `.installed-from` before the fix). Verified both
 directions against `~/.claude/skills/uxui-audit`: fresh → 0, appended line
 to deployed SKILL.md → DRIFT + 1, reinstalled → 0.
+
+## Follow-up — Cross-skill coherence (2026-07-03)
+
+### M29: Document the cap-at-S3 policy as a deliberate medium limit
+
+**Why:** The cross-skill coherence check (2026-07-03) noted that this
+skill caps unproven S4s at S3 pending live verification, while code
+audits keep severity and confidence as independent axes (a
+needs-verification 4 stays a 4). Both choices are right for their medium
+— a pixels-only audit can never confirm live-only claims within the same
+run, so its S4 class is verified-by-construction — but side by side they
+read as a contradiction. One sentence makes the choice a documented
+decision instead of an apparent oversight.
+
+**Approach:** Add one sentence to `workflow.md` § S4 refutation pass:
+severity here reflects **verified** impact — a pixels-only audit cannot
+confirm live-only claims within the run, so unproven catastrophics are
+capped rather than carried with a confidence flag (the model used by
+code-side audits, where triage can usually verify). Keep it generic — no
+sibling-skill names. Token-frugal: one sentence, matching the compressed
+idiom.
+
+**Tasks:**
+- [ ] workflow.md § S4 refutation pass: one-line rationale for the cap-at-S3 policy
+- [ ] Test: grep — the rationale sentence present once, section still compact
+- [ ] Commit & push
+- [ ] Deploy: `./install.sh --target all --force` + `--check` OK on all targets
+
+**Done when:** The policy rationale is one grep-able sentence in the S4
+refutation section; deployed to all targets.
