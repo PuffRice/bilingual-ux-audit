@@ -747,7 +747,7 @@ to deployed SKILL.md → DRIFT + 1, reinstalled → 0.
 
 ## Follow-up — Cross-skill coherence (2026-07-03)
 
-### M29: Document the cap-at-S3 policy as a deliberate medium limit
+### M29: Document the cap-at-S3 policy as a deliberate medium limit ✅
 
 **Why:** The cross-skill coherence check (2026-07-03) noted that this
 skill caps unproven S4s at S3 pending live verification, while code
@@ -767,10 +767,21 @@ sibling-skill names. Token-frugal: one sentence, matching the compressed
 idiom.
 
 **Tasks:**
-- [ ] workflow.md § S4 refutation pass: one-line rationale for the cap-at-S3 policy
-- [ ] Test: grep — the rationale sentence present once, section still compact
-- [ ] Commit & push
-- [ ] Deploy: `./install.sh --target all --force` + `--check` OK on all targets
+- [x] workflow.md § S4 refutation pass: one-line rationale for the cap-at-S3 policy
+- [x] Test: grep — the rationale sentence present once, section still compact
+- [x] Commit & push
+- [x] Deploy: `./install.sh --target all --force` + `--check` OK on all targets
 
 **Done when:** The policy rationale is one grep-able sentence in the S4
 refutation section; deployed to all targets.
+
+**Notes:** Done 2026-07-03. **IDD fallback** (same reason as M25/M26: the
+Test is a grep on doc content, no red-first harness). The sentence closes
+the refutation paragraph at `workflow.md:121-125`: "The cap is deliberate:
+severity here reflects **verified** impact — a pixels-only audit cannot
+confirm live-only claims within the run, so unproven catastrophics are
+capped rather than carried with a confidence flag (the model code-side
+audits use, where triage can usually verify)." Grep evidence:
+`grep -rc "confidence flag" uxui-audit/workflow.md` → 1, sole payload hit.
+Deployed before commit (same content); `--check` OK on claude, codex,
+opencode (exit 0).

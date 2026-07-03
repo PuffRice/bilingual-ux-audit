@@ -118,7 +118,11 @@ mid-load state? capture artifact (unloaded font, clipping)? state mismatch
 viewport/surface? If proving it needs DOM/live access, move it to "Needs a
 live / automated check" and cap it at S3 pending verification. Survivors
 carry a one-line `Verified: <how the refutation failed>` — the report
-template requires it on every S4.
+template requires it on every S4. The cap is deliberate: severity here
+reflects **verified** impact — a pixels-only audit cannot confirm live-only
+claims within the run, so unproven catastrophics are capped rather than
+carried with a confidence flag (the model code-side audits use, where
+triage can usually verify).
 
 ### Accepted-findings baseline
 
