@@ -413,13 +413,11 @@ unambiguous wording.
 **Done when:** The cross-reference notation is unambiguous and §N always
 refers to a top-level dimension group.
 
-**Notes:** Done 2026-07-03 (IDD — doc-wording milestone, no red-first
-harness). Both spots now read "Usability §1 (Nielsen heuristic 4,
-consistency), Content & Language §4 (i18n), or Journey §9". Sweep covered
-the whole payload: all other §N in dimensions.md already meant top-level
-groups; the "workflow.md §3/§5" phase refs M25/M26 had just added to
-report-template.md were normalized to "workflow.md Analyze/Guard" so §N
-carries exactly one meaning payload-wide.
+**Notes:** Both spots read "Usability §1 (Nielsen heuristic 4,
+consistency), Content & Language §4 (i18n), or Journey §9". Confirmed
+elsewhere in dimensions.md, §N already meant top-level groups; the
+report-template.md phase refs M25/M26 added were normalized to
+"workflow.md Analyze/Guard", so §N carries one meaning payload-wide.
 
 ---
 
@@ -621,21 +619,11 @@ consistency checks stay in the orchestrator (they need all surfaces).
 **Done when:** An S4 cannot appear in a report without its Verified line;
 fan-out guidance present in §3.
 
-**Notes:** The v0.4 compression (M15–M23) and M24 are already committed
-(`d7dd78d`, `0417601`, `ee92bdd`) even though several checkboxes still show
-unchecked — reconcile that bookkeeping (verify each Done-when, tick, mark
-headings) before or together with this milestone. M25 edits the current
-committed text. *(Update 2026-07-03: bookkeeping reconciled.)*
-**Execute after M27** — M27 realigns the emoji set in the same
-report-template conventions list this milestone extends.
-
-Done 2026-07-03, after M27 as planned. **IDD fallback** for this milestone:
-the Test task is a sample/judgment check on doc content with no runnable
-red-first harness, so per the TDD playbook it ran implement-then-verify.
-Verified: sample S4 entry without a `**Verified**:` line violates the new
-"Every S4 carries a Verified line" convention (cap-at-S3 + move to
-live-check consequence stated); refutation pass and fan-out subsections
-land at the end of workflow.md §3, before the Report phase.
+**Notes:** Bookkeeping for the v0.4 compression (M15–M23) and M24 —
+committed in `d7dd78d`, `0417601`, `ee92bdd` — was reconciled; ran after
+M27 as planned. IDD fallback: no red-first harness, so implement-then-
+verify. Verified: a sample S4 without `**Verified**:` fails the new
+convention; refutation and fan-out land at the end of `workflow.md` §3.
 
 ### M26: Findings handoff — hypotheses not directives, re-capture verification, accepted baseline ✅
 
@@ -671,14 +659,11 @@ filter step.
 accepted finding is filtered out; re-capture is documented as the per-fix
 verification.
 
-**Notes:** Done 2026-07-03. **IDD fallback** (same reason as M25: the Test
-is a sample walk of doc content, no red-first harness). Schema mirrors
-tech-audit's idiom exactly: key = `surface␟dimension␟title-slug` in one TSV
-column, then `severity⇥reason⇥date⇥revisit-by`. Sample walk verified both
-branches: matching row + no/future `revisit-by` → suppressed; past
-`revisit-by` (2026-06-15 < today) → resurfaced "revisit due"; unmatched →
-reported. `.gitignore`'s `.uxui-audit-runs/` pattern confirmed not to match
-the tracked `.uxui-audit/` dir.
+**Notes:** IDD fallback (same reason as M25: sample walk of doc content,
+no red-first harness). Schema mirrors tech-audit's idiom: key =
+`surface␟dimension␟title-slug`, then `severity⇥reason⇥date⇥revisit-by`.
+Sample walk verified both branches — a matching row with no/future
+`revisit-by` suppresses; a past `revisit-by` resurfaces "revisit due".
 
 ## v0.7 — Review findings (2026-07-03)
 
@@ -775,13 +760,27 @@ idiom.
 **Done when:** The policy rationale is one grep-able sentence in the S4
 refutation section; deployed to all targets.
 
-**Notes:** Done 2026-07-03. **IDD fallback** (same reason as M25/M26: the
-Test is a grep on doc content, no red-first harness). The sentence closes
-the refutation paragraph at `workflow.md:121-125`: "The cap is deliberate:
-severity here reflects **verified** impact — a pixels-only audit cannot
-confirm live-only claims within the run, so unproven catastrophics are
-capped rather than carried with a confidence flag (the model code-side
-audits use, where triage can usually verify)." Grep evidence:
+**Notes:** IDD fallback (same reason as M25/M26: grep on doc content, no
+red-first harness). Sentence lands at `workflow.md:121-125`; grep evidence
 `grep -rc "confidence flag" uxui-audit/workflow.md` → 1, sole payload hit.
-Deployed before commit (same content); `--check` OK on claude, codex,
-opencode (exit 0).
+Deployed before commit; `--check` OK on claude, codex, opencode (exit 0).
+
+## Follow-up — Devplan hygiene (2026-08-14)
+
+### M30: Trim oversized Notes blocks to the 5-line bound ✅
+
+**Why:** forge-flow's comment/devplan compliance pass found four
+`**Notes:**` blocks (M19, M25, M26, M29) exceeding the 5-line bound.
+
+**Approach:** Condense each to ≤5 lines, keeping the technical fact and
+dropping restated dates and resolved bookkeeping chatter already in git
+history.
+
+**Tasks:**
+- [x] Trim M19 Notes to ≤5 lines
+- [x] Trim M25 Notes to ≤5 lines
+- [x] Trim M26 Notes to ≤5 lines
+- [x] Trim M29 Notes to ≤5 lines (this block)
+
+**Done when:** Every `**Notes:**` block in the file is ≤5 lines; no
+dangling `🔄`/`- [~]` markers remain.
