@@ -337,3 +337,21 @@ will pick up the correct description. No source change needed.
 - [x] Commit & push
 
 **Done when:** `DEVPLAN.md` holds only the pointer plus M1-M13 and M16, `DEVPLAN-ARCHIVE.md` holds the 15 compressed lines, and the ID-set diff between before and after is empty. ✅ Verified: diff of the union of archived+active IDs against the pre-archive ID set is empty.
+
+---
+
+## Follow-up — Plain-folder distribution (2026-11-23)
+
+### M32: The repo distributes the skill as a plain folder ✅
+
+**Why:** `install.sh` only copied `uxui-audit/` into assistant directories and wrapped that copy in `--check`, `--force` and `--target` options. A `cp -r` does the same work, and the script was one more file to keep in step with every assistant's skills path.
+
+**Approach:** Delete the script, rewrite the README Install section as a copy procedure per assistant with an update step, and remove the layout entry that listed the script. Closed-milestone text that mentions the installer stays as written.
+
+**Tasks:**
+- [x] `git rm install.sh`
+- [x] Rewrite the README Install section (copy per assistant, Codex pinned installer, update, not-provided note)
+- [x] Fix the README Gemini row and the repository layout listing
+- [x] Grep for live `install.sh` and `--target` references
+
+**Done when:** No file except closed-milestone history mentions `install.sh`, and the README Install section describes copying the `uxui-audit/` folder. ✅ Verified by grep.

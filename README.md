@@ -49,17 +49,32 @@ The skill itself is just Markdown + one Node script — **no build step**.
 
 ## Install
 
-```sh
-git clone git@github.com:GuidanceStudio/uxui-audit-skill.git
-cd uxui-audit-skill
-./install.sh --target claude      # ~/.claude/skills/uxui-audit/
-./install.sh --target codex        # ~/.codex/skills/uxui-audit/
-./install.sh --target opencode     # ~/.config/opencode/skills/uxui-audit/
-./install.sh --target all           # claude + codex + opencode
-./install.sh --target manual        # print the folder path; copy it yourself
-# or one-liner:
-bash <(curl -fsSL https://raw.githubusercontent.com/GuidanceStudio/uxui-audit-skill/main/install.sh) --target claude
+`uxui-audit/` is the whole skill: one flat folder that follows the common `SKILL.md`
+layout. Put a copy where your assistant reads skills.
+
+```bash
+git clone <repository-url> uxui-audit-skill
+cp -r uxui-audit-skill/uxui-audit ~/.claude/skills/uxui-audit            # Claude Code
+cp -r uxui-audit-skill/uxui-audit ~/.gemini/skills/uxui-audit            # Gemini CLI
+cp -r uxui-audit-skill/uxui-audit ~/.config/opencode/skills/uxui-audit   # opencode
 ```
+
+For Codex, copy the folder to `~/.agents/skills/uxui-audit`, or use its skill installer
+pinned to a tag or a commit instead of `main`, because a moving branch changes the
+instructions the assistant follows:
+
+```
+$skill-installer install <owner>/<repository>/tree/<tag-or-commit>/uxui-audit
+```
+
+Keep one active copy per assistant.
+
+**Update.** Save any local edits, then replace the whole installed folder with the new
+one. `diff -r uxui-audit-skill/uxui-audit <installed folder>` shows whether a copy has
+drifted from the source.
+
+**Not provided.** There is no installer script, no remote one-liner and no Gemini TOML
+or `AGENTS.md` wrapper; earlier versions had them.
 
 ## Use
 
@@ -71,7 +86,7 @@ want:
 | Claude Code | `/uxui-audit`, or just ask ("UX audit of my app") |
 | Codex CLI | `/uxui-audit` (same SKILL.md standard), or ask |
 | opencode | `/uxui-audit`, or ask |
-| Gemini CLI | `/uxui-audit` (installed as a TOML command) |
+| Gemini CLI | `/uxui-audit`, or ask |
 | Cursor / Windsurf / Copilot / Aider | reference the skill from `AGENTS.md`, then ask |
 
 Typical phrasings: `"UX audit of http://localhost:3000"`, `"heuristic evaluation"`,
@@ -94,7 +109,6 @@ node <your-skills-dir>/uxui-audit/scripts/capture.mjs uxui-audit.config.json
 
 ```
 uxui-audit-skill/
-├── install.sh
 ├── README.md
 ├── LICENSE
 ├── DEVPLAN.md
