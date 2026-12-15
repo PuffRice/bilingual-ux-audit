@@ -1,0 +1,2527 @@
+{
+  "rows": [
+    {
+      "journey": "preview",
+      "step": "start",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 127.60000014305115,
+      "axe": [
+        {
+          "id": "color-contrast",
+          "count": 1
+        },
+        {
+          "id": "label",
+          "count": 1
+        }
+      ],
+      "checks": [
+        {
+          "rule": "UX-001",
+          "kind": "fits",
+          "selector": "#title",
+          "actual": "true",
+          "expected": "true",
+          "pass": true,
+          "box": [
+            16,
+            83.890625,
+            328,
+            37.1875
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 37,
+            "scrollWidth": 328,
+            "scrollHeight": 37,
+            "overflow": "hidden",
+            "font": "24px",
+            "lineHeight": "37.2px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "rule": "UX-002",
+          "kind": "text",
+          "selector": "#key",
+          "actual": "Balance ৳100",
+          "expected": "Balance ৳100",
+          "pass": true,
+          "box": [
+            16,
+            133.078125,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "rule": "UX-007",
+          "kind": "contrast",
+          "selector": "#hint",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            16,
+            256.75,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(170, 170, 170)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false,
+            "ratio": 2.32
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0001.png",
+      "hash": "5cbe50901189dd81466e8b79b2594ea4455ad7ad0dbead75f49bf3b29a799011",
+      "timestamp": "2026-12-14T16:32:41.220Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "keyboard",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 127.60000014305115,
+      "checks": [
+        {
+          "rule": "UX-006",
+          "kind": "focus",
+          "selector": "#help",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            112.171875,
+            305.640625,
+            39.21875,
+            24
+          ],
+          "measurements": {
+            "width": 0,
+            "height": 0,
+            "scrollWidth": 0,
+            "scrollHeight": 0,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0002.png",
+      "hash": "85a8d966e13a6c95ecfc4dcdf6f96d979c1c4784a6c0be54e223dc561a1b1a53",
+      "timestamp": "2026-12-14T16:32:41.443Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "digits",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 127.60000014305115,
+      "checks": [
+        {
+          "rule": "UX-L10N-004",
+          "kind": "text",
+          "selector": "#result",
+          "actual": "Draft ready",
+          "expected": "Draft ready",
+          "pass": true,
+          "box": [
+            16,
+            352.53125,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0003.png",
+      "hash": "e059d441f3b9bb2700f802cf0bc444c64c30a043ac530977c0e8176660488bfa",
+      "timestamp": "2026-12-14T16:32:41.677Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "shortfall",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 127.60000014305115,
+      "checks": [
+        {
+          "rule": "UX-005",
+          "kind": "text",
+          "selector": "#result",
+          "actual": "Insufficient balance",
+          "expected": "Insufficient balance",
+          "pass": true,
+          "box": [
+            16,
+            352.53125,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0004.png",
+      "hash": "a6b9082657f549e628c383d30c1df75cdd19847b46d37c860614bacb8619de26",
+      "timestamp": "2026-12-14T16:32:41.917Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "switch",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 127.60000014305115,
+      "checks": [
+        {
+          "rule": "UX-003",
+          "kind": "value",
+          "selector": "#amount",
+          "actual": "50",
+          "expected": "50",
+          "pass": true,
+          "box": [
+            16,
+            181.671875,
+            286,
+            43.890625
+          ],
+          "measurements": {
+            "width": 260,
+            "height": 42,
+            "scrollWidth": 260,
+            "scrollHeight": 42,
+            "overflow": "clip",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0005.png",
+      "hash": "1dc91a0e3c673eca7c51653f74dc6a3156eb0acc9394c71ca2f888e20772b0bc",
+      "timestamp": "2026-12-14T16:32:42.163Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "persist",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 57,
+      "checks": [
+        {
+          "rule": "switch-language",
+          "kind": "lang",
+          "selector": "html",
+          "actual": "bn-BD",
+          "expected": "bn-BD",
+          "pass": true,
+          "box": [
+            0,
+            0,
+            360,
+            481.015625
+          ],
+          "measurements": {
+            "width": 360,
+            "height": 800,
+            "scrollWidth": 360,
+            "scrollHeight": 800,
+            "overflow": "visible",
+            "font": "16px",
+            "lineHeight": "normal",
+            "foreground": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0006.png",
+      "hash": "1b88ce01a162775bce577f43f855e6aa3ec8bc054919b4701d480394b49d474e",
+      "timestamp": "2026-12-14T16:32:42.697Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "loading",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "simulated loading",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 57,
+      "checks": [
+        {
+          "rule": "state-loading",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "loading",
+          "expected": "loading",
+          "pass": true,
+          "box": [
+            16,
+            333.34375,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0007.png",
+      "hash": "6b64d86531fdb6898aa9ef749d5e7aa1e81433ca86b522b1d4ebfd4bbc167861",
+      "timestamp": "2026-12-14T16:32:42.876Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "empty",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "simulated empty",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading",
+        "select #states empty"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 57,
+      "checks": [
+        {
+          "rule": "state-empty",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "empty",
+          "expected": "empty",
+          "pass": true,
+          "box": [
+            16,
+            333.34375,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0008.png",
+      "hash": "01cb1a5e9833db1796f78e728753e30107b647093981d28079b551d433e5de61",
+      "timestamp": "2026-12-14T16:32:43.039Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "error",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "simulated error",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading",
+        "select #states empty",
+        "select #states error"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 57,
+      "checks": [
+        {
+          "rule": "state-error",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "error",
+          "expected": "error",
+          "pass": true,
+          "box": [
+            16,
+            333.34375,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0009.png",
+      "hash": "080dd1ee6269360403cd1506956ca8f5c5d2b9c9b701428ba6ca7063d667cec4",
+      "timestamp": "2026-12-14T16:32:43.225Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "start",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 89.20000004768372,
+      "axe": [
+        {
+          "id": "color-contrast",
+          "count": 1
+        },
+        {
+          "id": "label",
+          "count": 1
+        }
+      ],
+      "checks": [
+        {
+          "rule": "UX-001",
+          "kind": "fits",
+          "selector": "#title",
+          "actual": "true",
+          "expected": "true",
+          "pass": true,
+          "box": [
+            380,
+            83.890625,
+            520,
+            37.1875
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 37,
+            "scrollWidth": 520,
+            "scrollHeight": 37,
+            "overflow": "hidden",
+            "font": "24px",
+            "lineHeight": "37.2px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "rule": "UX-002",
+          "kind": "text",
+          "selector": "#key",
+          "actual": "Balance ৳100",
+          "expected": "Balance ৳100",
+          "pass": true,
+          "box": [
+            380,
+            133.078125,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "rule": "UX-007",
+          "kind": "contrast",
+          "selector": "#hint",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            380,
+            256.75,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(170, 170, 170)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false,
+            "ratio": 2.32
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0010.png",
+      "hash": "f245d4ba9c781eb3a4960df0dd1d8e4c59d64e054fe51813be815ef1fab8ff1b",
+      "timestamp": "2026-12-14T16:32:44.421Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "keyboard",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 89.20000004768372,
+      "checks": [
+        {
+          "rule": "UX-006",
+          "kind": "focus",
+          "selector": "#help",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            476.171875,
+            305.640625,
+            39.21875,
+            24
+          ],
+          "measurements": {
+            "width": 0,
+            "height": 0,
+            "scrollWidth": 0,
+            "scrollHeight": 0,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0011.png",
+      "hash": "446ea15f5d7cdb03f09873882185e6882f3bd5896f7574998a336b34510f6b55",
+      "timestamp": "2026-12-14T16:32:44.639Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "digits",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 89.20000004768372,
+      "checks": [
+        {
+          "rule": "UX-L10N-004",
+          "kind": "text",
+          "selector": "#result",
+          "actual": "Draft ready",
+          "expected": "Draft ready",
+          "pass": true,
+          "box": [
+            380,
+            352.53125,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0012.png",
+      "hash": "4d817ef68d6a35897d374994ad4588e181e080aee4368ff35e5212b301f47003",
+      "timestamp": "2026-12-14T16:32:44.944Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "shortfall",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 89.20000004768372,
+      "checks": [
+        {
+          "rule": "UX-005",
+          "kind": "text",
+          "selector": "#result",
+          "actual": "Insufficient balance",
+          "expected": "Insufficient balance",
+          "pass": true,
+          "box": [
+            380,
+            352.53125,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0013.png",
+      "hash": "426d041f8c3e8cfc7e4949a2a3621dce140e9e0572012e9a2d282585e021d942",
+      "timestamp": "2026-12-14T16:32:45.244Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "switch",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 89.20000004768372,
+      "checks": [
+        {
+          "rule": "UX-003",
+          "kind": "value",
+          "selector": "#amount",
+          "actual": "50",
+          "expected": "50",
+          "pass": true,
+          "box": [
+            380,
+            181.671875,
+            286,
+            43.890625
+          ],
+          "measurements": {
+            "width": 260,
+            "height": 42,
+            "scrollWidth": 260,
+            "scrollHeight": 42,
+            "overflow": "clip",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0014.png",
+      "hash": "6cb7b4166d129b4209c29603bab025f873bc5cb6c79b0e539a27fca98749e3fa",
+      "timestamp": "2026-12-14T16:32:45.549Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "persist",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 46.40000009536743,
+      "checks": [
+        {
+          "rule": "switch-language",
+          "kind": "lang",
+          "selector": "html",
+          "actual": "bn-BD",
+          "expected": "bn-BD",
+          "pass": true,
+          "box": [
+            0,
+            0,
+            1280,
+            481.015625
+          ],
+          "measurements": {
+            "width": 1280,
+            "height": 900,
+            "scrollWidth": 1280,
+            "scrollHeight": 900,
+            "overflow": "visible",
+            "font": "16px",
+            "lineHeight": "normal",
+            "foreground": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0015.png",
+      "hash": "c5a45de912d451e7a763d9e7ac1b3a0071aaeed92186e4572a48a41f82522064",
+      "timestamp": "2026-12-14T16:32:46.148Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "loading",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "simulated loading",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 46.40000009536743,
+      "checks": [
+        {
+          "rule": "state-loading",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "loading",
+          "expected": "loading",
+          "pass": true,
+          "box": [
+            380,
+            333.34375,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0016.png",
+      "hash": "4ebed83968b7a99f9573c92be347ebc4b66845739392e7d89fbfe81452f3c8ec",
+      "timestamp": "2026-12-14T16:32:46.347Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "empty",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "simulated empty",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading",
+        "select #states empty"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 46.40000009536743,
+      "checks": [
+        {
+          "rule": "state-empty",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "empty",
+          "expected": "empty",
+          "pass": true,
+          "box": [
+            380,
+            333.34375,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0017.png",
+      "hash": "cdd7e7f539519a701ed42f9a1aa50d0a752a2ccb578cac280e918e2d7aa1ebfb",
+      "timestamp": "2026-12-14T16:32:46.552Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "error",
+      "role": "guest",
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "simulated error",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading",
+        "select #states empty",
+        "select #states error"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 46.40000009536743,
+      "checks": [
+        {
+          "rule": "state-error",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "error",
+          "expected": "error",
+          "pass": true,
+          "box": [
+            380,
+            333.34375,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0018.png",
+      "hash": "fab45c9422802ef6a39581fe48c45268c3fcc00ba4a0aab2c8037b9a0b21399b",
+      "timestamp": "2026-12-14T16:32:46.754Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "start",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 67,
+      "axe": [
+        {
+          "id": "color-contrast",
+          "count": 1
+        },
+        {
+          "id": "label",
+          "count": 1
+        }
+      ],
+      "checks": [
+        {
+          "rule": "UX-001",
+          "kind": "fits",
+          "selector": "#title",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            16,
+            83.890625,
+            328,
+            18
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 18,
+            "scrollWidth": 328,
+            "scrollHeight": 74,
+            "overflow": "hidden",
+            "font": "24px",
+            "lineHeight": "37.2px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "rule": "UX-002",
+          "kind": "text",
+          "selector": "#key",
+          "actual": "wallet.balance.label",
+          "expected": "ব্যালেন্স ৳১০০",
+          "pass": false,
+          "box": [
+            16,
+            113.890625,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "rule": "UX-007",
+          "kind": "contrast",
+          "selector": "#hint",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            16,
+            237.5625,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(170, 170, 170)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false,
+            "ratio": 2.32
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0019.png",
+      "hash": "1b88ce01a162775bce577f43f855e6aa3ec8bc054919b4701d480394b49d474e",
+      "timestamp": "2026-12-14T16:32:48.100Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "keyboard",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 67,
+      "checks": [
+        {
+          "rule": "UX-006",
+          "kind": "focus",
+          "selector": "#help",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            131.09375,
+            286.453125,
+            39.21875,
+            24
+          ],
+          "measurements": {
+            "width": 0,
+            "height": 0,
+            "scrollWidth": 0,
+            "scrollHeight": 0,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0020.png",
+      "hash": "6956ddea164716c4dd5028f1afe66cb456c7251df46ef07eed67c1cd72869e25",
+      "timestamp": "2026-12-14T16:32:48.321Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "digits",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 67,
+      "checks": [
+        {
+          "rule": "UX-L10N-004",
+          "kind": "text",
+          "selector": "#result",
+          "actual": "খসড়া প্রস্তুত",
+          "expected": "খসড়া প্রস্তুত",
+          "pass": true,
+          "box": [
+            16,
+            333.34375,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0021.png",
+      "hash": "12d540f5c4e7042f8ca6d6424599b4e67bb469a5e159dab188d38b16219d0a56",
+      "timestamp": "2026-12-14T16:32:48.567Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "shortfall",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 67,
+      "checks": [
+        {
+          "rule": "UX-005",
+          "kind": "text",
+          "selector": "#result",
+          "actual": "অপর্যাপ্ত ভারসাম্য",
+          "expected": "আপনার অ্যাকাউন্টে পর্যাপ্ত টাকা নেই।",
+          "pass": false,
+          "box": [
+            16,
+            333.34375,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0022.png",
+      "hash": "06ff6c1d796f9840892178ecbd28d5324a8c8e5ef0b166aa657d886014c5fc1c",
+      "timestamp": "2026-12-14T16:32:48.807Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "switch",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 67,
+      "checks": [
+        {
+          "rule": "UX-003",
+          "kind": "value",
+          "selector": "#amount",
+          "actual": "50",
+          "expected": "50",
+          "pass": true,
+          "box": [
+            16,
+            200.859375,
+            286,
+            43.890625
+          ],
+          "measurements": {
+            "width": 260,
+            "height": 42,
+            "scrollWidth": 260,
+            "scrollHeight": 42,
+            "overflow": "clip",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0023.png",
+      "hash": "b30ab5f3a91ec6968d78339192ff24566951f6ed094fb0734ed045b33cc329c8",
+      "timestamp": "2026-12-14T16:32:49.026Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "persist",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 41.59999990463257,
+      "checks": [
+        {
+          "rule": "switch-language",
+          "kind": "lang",
+          "selector": "html",
+          "actual": "en",
+          "expected": "en",
+          "pass": true,
+          "box": [
+            0,
+            0,
+            360,
+            500.203125
+          ],
+          "measurements": {
+            "width": 360,
+            "height": 800,
+            "scrollWidth": 360,
+            "scrollHeight": 800,
+            "overflow": "visible",
+            "font": "16px",
+            "lineHeight": "normal",
+            "foreground": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0024.png",
+      "hash": "5cbe50901189dd81466e8b79b2594ea4455ad7ad0dbead75f49bf3b29a799011",
+      "timestamp": "2026-12-14T16:32:49.440Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "loading",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "simulated loading",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 41.59999990463257,
+      "checks": [
+        {
+          "rule": "state-loading",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "loading",
+          "expected": "loading",
+          "pass": true,
+          "box": [
+            16,
+            352.53125,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0025.png",
+      "hash": "11577c44dc2f152ebbb42707f141338e6360a03e945345aae81a8c00f4d92ad6",
+      "timestamp": "2026-12-14T16:32:49.598Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "empty",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "simulated empty",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading",
+        "select #states empty"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 41.59999990463257,
+      "checks": [
+        {
+          "rule": "state-empty",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "empty",
+          "expected": "empty",
+          "pass": true,
+          "box": [
+            16,
+            352.53125,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0026.png",
+      "hash": "5a7cb739955f0e3c343c7048af6be59e4d4b7a16c09859a238e2051d796f15a7",
+      "timestamp": "2026-12-14T16:32:49.744Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "error",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "route": "/",
+      "state": "simulated error",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading",
+        "select #states empty",
+        "select #states error"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 41.59999990463257,
+      "checks": [
+        {
+          "rule": "state-error",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "error",
+          "expected": "error",
+          "pass": true,
+          "box": [
+            16,
+            352.53125,
+            328,
+            27.890625
+          ],
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0027.png",
+      "hash": "c72cd132df9fa72bb711fd6e4b44e530eef4a44520bf2bfc94f93b90943be054",
+      "timestamp": "2026-12-14T16:32:49.891Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "start",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 76.89999985694885,
+      "axe": [
+        {
+          "id": "color-contrast",
+          "count": 1
+        },
+        {
+          "id": "label",
+          "count": 1
+        }
+      ],
+      "checks": [
+        {
+          "rule": "UX-001",
+          "kind": "fits",
+          "selector": "#title",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            380,
+            83.890625,
+            520,
+            18
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 18,
+            "scrollWidth": 520,
+            "scrollHeight": 74,
+            "overflow": "hidden",
+            "font": "24px",
+            "lineHeight": "37.2px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "rule": "UX-002",
+          "kind": "text",
+          "selector": "#key",
+          "actual": "wallet.balance.label",
+          "expected": "ব্যালেন্স ৳১০০",
+          "pass": false,
+          "box": [
+            380,
+            113.890625,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "rule": "UX-007",
+          "kind": "contrast",
+          "selector": "#hint",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            380,
+            237.5625,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(170, 170, 170)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false,
+            "ratio": 2.32
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0028.png",
+      "hash": "c5a45de912d451e7a763d9e7ac1b3a0071aaeed92186e4572a48a41f82522064",
+      "timestamp": "2026-12-14T16:32:51.166Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "keyboard",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 76.89999985694885,
+      "checks": [
+        {
+          "rule": "UX-006",
+          "kind": "focus",
+          "selector": "#help",
+          "actual": "false",
+          "expected": "true",
+          "pass": false,
+          "box": [
+            495.09375,
+            286.453125,
+            39.21875,
+            24
+          ],
+          "measurements": {
+            "width": 0,
+            "height": 0,
+            "scrollWidth": 0,
+            "scrollHeight": 0,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0029.png",
+      "hash": "4df7fc7a6cbb61187772b3b906d96156f38f55e2896e684db83c217f46aac04a",
+      "timestamp": "2026-12-14T16:32:51.395Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "digits",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 76.89999985694885,
+      "checks": [
+        {
+          "rule": "UX-L10N-004",
+          "kind": "text",
+          "selector": "#result",
+          "actual": "খসড়া প্রস্তুত",
+          "expected": "খসড়া প্রস্তুত",
+          "pass": true,
+          "box": [
+            380,
+            333.34375,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0030.png",
+      "hash": "65582fbe4af3b3522658998c247d0edcf183525a5701f83ac4c595bc2edc36e9",
+      "timestamp": "2026-12-14T16:32:51.657Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "shortfall",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "fail",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview"
+      ],
+      "signals": {
+        "lang": "bn-BD",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 76.89999985694885,
+      "checks": [
+        {
+          "rule": "UX-005",
+          "kind": "text",
+          "selector": "#result",
+          "actual": "অপর্যাপ্ত ভারসাম্য",
+          "expected": "আপনার অ্যাকাউন্টে পর্যাপ্ত টাকা নেই।",
+          "pass": false,
+          "box": [
+            380,
+            333.34375,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0031.png",
+      "hash": "d2266cd4b8cd2130c8c81bb83e8848f83654156560d7548c781cee36ba6a81e4",
+      "timestamp": "2026-12-14T16:32:51.922Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "switch",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 76.89999985694885,
+      "checks": [
+        {
+          "rule": "UX-003",
+          "kind": "value",
+          "selector": "#amount",
+          "actual": "50",
+          "expected": "50",
+          "pass": true,
+          "box": [
+            380,
+            200.859375,
+            286,
+            43.890625
+          ],
+          "measurements": {
+            "width": 260,
+            "height": 42,
+            "scrollWidth": 260,
+            "scrollHeight": 42,
+            "overflow": "clip",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0032.png",
+      "hash": "fe8659a9f0fc40f7a1123dccf170b4c773bb8cf1b807bfb86db572f25fa86111",
+      "timestamp": "2026-12-14T16:32:52.211Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "persist",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "normal",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 47.299999952316284,
+      "checks": [
+        {
+          "rule": "switch-language",
+          "kind": "lang",
+          "selector": "html",
+          "actual": "en",
+          "expected": "en",
+          "pass": true,
+          "box": [
+            0,
+            0,
+            1280,
+            500.203125
+          ],
+          "measurements": {
+            "width": 1280,
+            "height": 900,
+            "scrollWidth": 1280,
+            "scrollHeight": 900,
+            "overflow": "visible",
+            "font": "16px",
+            "lineHeight": "normal",
+            "foreground": "rgb(0, 0, 0)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0033.png",
+      "hash": "f245d4ba9c781eb3a4960df0dd1d8e4c59d64e054fe51813be815ef1fab8ff1b",
+      "timestamp": "2026-12-14T16:32:52.812Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "loading",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "simulated loading",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 47.299999952316284,
+      "checks": [
+        {
+          "rule": "state-loading",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "loading",
+          "expected": "loading",
+          "pass": true,
+          "box": [
+            380,
+            352.53125,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0034.png",
+      "hash": "57a38a3c8d9aafbf3c59674856db876bb5e445f3d494b9539787f11cb33d6755",
+      "timestamp": "2026-12-14T16:32:53.060Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "empty",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "simulated empty",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading",
+        "select #states empty"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 47.299999952316284,
+      "checks": [
+        {
+          "rule": "state-empty",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "empty",
+          "expected": "empty",
+          "pass": true,
+          "box": [
+            380,
+            352.53125,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0035.png",
+      "hash": "e419252543ff981b054d431adeea3bb762fb40167433f9c4cd03be2e21149636",
+      "timestamp": "2026-12-14T16:32:53.287Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    },
+    {
+      "journey": "preview",
+      "step": "error",
+      "role": "guest",
+      "locale": "bn-BD",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "route": "/",
+      "state": "simulated error",
+      "scale": 1,
+      "status": "pass",
+      "reason": "",
+      "steps": [
+        "Open /",
+        "press #preview Tab",
+        "fill #amount ৫০",
+        "click #preview",
+        "fill #amount 150",
+        "click #preview",
+        "fill #amount 50",
+        "click #switch",
+        "reload",
+        "select #states loading",
+        "select #states empty",
+        "select #states error"
+      ],
+      "signals": {
+        "lang": "en",
+        "bengali": true,
+        "latin": true
+      },
+      "loadMs": 47.299999952316284,
+      "checks": [
+        {
+          "rule": "state-error",
+          "kind": "text",
+          "selector": "#status",
+          "actual": "error",
+          "expected": "error",
+          "pass": true,
+          "box": [
+            380,
+            352.53125,
+            520,
+            27.890625
+          ],
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ],
+      "original": "screenshots/after-fix/0036.png",
+      "hash": "388ca600c71146620d3bad506b3cd180ab4afee2ca3edb7b004af4062ea9095e",
+      "timestamp": "2026-12-14T16:32:53.485Z",
+      "redaction": "Password, data-sensitive and configured selectors masked. Inspect before export."
+    }
+  ],
+  "skips": [
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link",
+    "Excluded link"
+  ],
+  "browserVersion": "160.0.8195.19"
+}

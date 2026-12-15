@@ -1,0 +1,26 @@
+product:
+  domain: fintech
+  market: BD
+  audience: general consumers
+  critical_tasks: [sign-in, view-balance, transfer-preview]
+localization:
+  locales: [en, bn-BD]
+  default_locale: en
+  allow_code_switching: true
+  bangla_style: conversational-professional
+  numeral_policy: product-defined
+scope:
+  base_url: http://localhost:3000
+  allowed_origins: [http://localhost:3000]
+  viewports:
+    - {width: 360, height: 800}
+    - {width: 768, height: 1024}
+    - {width: 1440, height: 900}
+  max_routes: 30
+  max_actions_per_journey: 20
+  max_duration_minutes: 30
+  roles: [guest]
+  allow_mutation: false
+output:
+  directory: ux-audits
+  report_language: en

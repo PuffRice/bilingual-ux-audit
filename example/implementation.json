@@ -1,0 +1,241 @@
+{
+  "run": "2026-12-14T16-32-06-831Z-43019c37",
+  "revision": "fixture-v1",
+  "approved": [
+    "UX-003",
+    "UX-L10N-004"
+  ],
+  "changes": [
+    {
+      "file": "index.html",
+      "ids": [
+        "UX-003",
+        "UX-L10N-004"
+      ],
+      "diff": "fixture.patch"
+    }
+  ],
+  "tests": [
+    {
+      "id": "UX-003",
+      "status": "fixed",
+      "evidence": [
+        {
+          "status": "pass",
+          "before": "screenshots/original/0005.png",
+          "after": "screenshots/after-fix/0005.png",
+          "locale": "en",
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "role": "guest",
+          "step": "switch",
+          "actual": "50",
+          "expected": "50",
+          "measurements": {
+            "width": 260,
+            "height": 42,
+            "scrollWidth": 260,
+            "scrollHeight": 42,
+            "overflow": "clip",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false
+          }
+        },
+        {
+          "status": "pass",
+          "before": "screenshots/original/0014.png",
+          "after": "screenshots/after-fix/0014.png",
+          "locale": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "role": "guest",
+          "step": "switch",
+          "actual": "50",
+          "expected": "50",
+          "measurements": {
+            "width": 260,
+            "height": 42,
+            "scrollWidth": 260,
+            "scrollHeight": 42,
+            "overflow": "clip",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false
+          }
+        },
+        {
+          "status": "pass",
+          "before": "screenshots/original/0023.png",
+          "after": "screenshots/after-fix/0023.png",
+          "locale": "bn-BD",
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "role": "guest",
+          "step": "switch",
+          "actual": "50",
+          "expected": "50",
+          "measurements": {
+            "width": 260,
+            "height": 42,
+            "scrollWidth": 260,
+            "scrollHeight": 42,
+            "overflow": "clip",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false
+          }
+        },
+        {
+          "status": "pass",
+          "before": "screenshots/original/0032.png",
+          "after": "screenshots/after-fix/0032.png",
+          "locale": "bn-BD",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "role": "guest",
+          "step": "switch",
+          "actual": "50",
+          "expected": "50",
+          "measurements": {
+            "width": 260,
+            "height": 42,
+            "scrollWidth": 260,
+            "scrollHeight": 42,
+            "overflow": "clip",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(16, 39, 57)",
+            "background": "rgb(255, 255, 255)",
+            "focused": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "UX-L10N-004",
+      "status": "fixed",
+      "evidence": [
+        {
+          "status": "pass",
+          "before": "screenshots/original/0003.png",
+          "after": "screenshots/after-fix/0003.png",
+          "locale": "en",
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "role": "guest",
+          "step": "digits",
+          "actual": "Draft ready",
+          "expected": "Draft ready",
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "status": "pass",
+          "before": "screenshots/original/0012.png",
+          "after": "screenshots/after-fix/0012.png",
+          "locale": "en",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "role": "guest",
+          "step": "digits",
+          "actual": "Draft ready",
+          "expected": "Draft ready",
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "status": "pass",
+          "before": "screenshots/original/0021.png",
+          "after": "screenshots/after-fix/0021.png",
+          "locale": "bn-BD",
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "role": "guest",
+          "step": "digits",
+          "actual": "খসড়া প্রস্তুত",
+          "expected": "খসড়া প্রস্তুত",
+          "measurements": {
+            "width": 328,
+            "height": 28,
+            "scrollWidth": 328,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        },
+        {
+          "status": "pass",
+          "before": "screenshots/original/0030.png",
+          "after": "screenshots/after-fix/0030.png",
+          "locale": "bn-BD",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "role": "guest",
+          "step": "digits",
+          "actual": "খসড়া প্রস্তুত",
+          "expected": "খসড়া প্রস্তুত",
+          "measurements": {
+            "width": 520,
+            "height": 28,
+            "scrollWidth": 520,
+            "scrollHeight": 28,
+            "overflow": "visible",
+            "font": "18px",
+            "lineHeight": "27.9px",
+            "foreground": "rgb(142, 23, 49)",
+            "background": "rgba(0, 0, 0, 0)",
+            "focused": false
+          }
+        }
+      ]
+    }
+  ],
+  "status": "replayed"
+}

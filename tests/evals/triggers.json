@@ -1,0 +1,10 @@
+[
+ ["Audit localhost checkout in English and Bangla on mobile and desktop","uxui-audit"],
+ ["বাংলা স্ক্রিনশটের লেখা কাটা যাচ্ছে কি না দেখুন","uxui-audit"],
+ ["Apply approved UX-003 from the audit to this checkout","uxui-fix"],
+ ["Recheck UX-003 after the fix in both languages and compare screenshots","uxui-verify"],
+ ["Translate this press release into Bangla","none"],
+ ["Build a new landing page","none"],
+ ["Review the authentication source code only","none"],
+ ["Explain WCAG in general","none"]
+]

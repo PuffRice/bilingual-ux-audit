@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "run": "2026-12-14T16-32-06-831Z-43019c37",
+  "build": "fixture-v1",
+  "timestamp": "2026-12-14T16:32:24.569Z",
+  "mode": "live interactive",
+  "browserVersion": "160.0.8195.19",
+  "tools": {
+    "node": "v24.21.0",
+    "playwright": "1.66.0",
+    "axe": "4.14.1"
+  },
+  "registry": "2026-12-14.1",
+  "audience": "Bilingual test wallet users",
+  "locales": [
+    "en",
+    "bn-BD"
+  ],
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800
+    },
+    {
+      "width": 1280,
+      "height": 900
+    }
+  ],
+  "target": "WCAG 2.2 AA",
+  "budget": {
+    "routes": 30,
+    "actions": 20,
+    "minutes": 30
+  },
+  "fixture": "wallet-100",
+  "limitations": "Bounded sample. No user study, field timing or conformance claim.",
+  "strengths": [
+    "Visible language choices use native labels. The preview is separate from any actual transfer."
+  ],
+  "walkthrough": [
+    "Preview • Goal is to check a draft. A labeled amount input and Preview button signal the next step. Local digits lead to an error instead of progress. Comprehension needs user testing.",
+    "Switch • Native labels identify the destination language. Recheck the draft and language after switching and reload. Retyping is a risk for users who rely on memory."
+  ]
+}

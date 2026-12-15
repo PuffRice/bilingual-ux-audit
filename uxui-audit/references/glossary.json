@@ -1,0 +1,94 @@
+{
+  "fintech.balance": {
+    "english": "Insufficient balance",
+    "preferred": "আপনার অ্যাকাউন্টে পর্যাপ্ত টাকা নেই।",
+    "allowed": [],
+    "context": "Wallet shortfall",
+    "avoid": "অপর্যাপ্ত ভারসাম্য",
+    "example": "পরিমাণ কমিয়ে আবার চেষ্টা করুন।",
+    "status": "hypothesis",
+    "reviewer": "Confirm with native users and product glossary"
+  },
+  "fintech.code": {
+    "english": "One-time code",
+    "preferred": "OTP",
+    "allowed": [
+      "ওটিপি"
+    ],
+    "context": "Code labels only. PIN is a distinct credential.",
+    "avoid": "Generic code without purpose",
+    "example": "OTP লিখুন",
+    "status": "hypothesis",
+    "reviewer": "Confirm with native users and product glossary"
+  },
+  "pos.receipt": {
+    "english": "Receipt",
+    "preferred": "রসিদ",
+    "allowed": [
+      "রিসিট"
+    ],
+    "context": "Sale complete",
+    "avoid": "চালান unless invoice",
+    "example": "রসিদ প্রিন্ট করুন",
+    "status": "hypothesis",
+    "reviewer": "Confirm with native users and product glossary"
+  },
+  "commerce.pay": {
+    "english": "Payment",
+    "preferred": "পেমেন্ট",
+    "allowed": [
+      "মূল্য পরিশোধ"
+    ],
+    "context": "Checkout",
+    "avoid": "Ambiguous next",
+    "example": "পেমেন্ট পদ্ধতি",
+    "status": "hypothesis",
+    "reviewer": "Confirm with native users and product glossary"
+  },
+  "education.lesson": {
+    "english": "Lesson",
+    "preferred": "পাঠ",
+    "allowed": [
+      "লেসন"
+    ],
+    "context": "Learning unit",
+    "avoid": "Unexplained codes",
+    "example": "পরবর্তী পাঠ",
+    "status": "hypothesis",
+    "reviewer": "Confirm with native users and product glossary"
+  },
+  "saas.dismiss": {
+    "english": "Dismiss",
+    "preferred": "বন্ধ করুন",
+    "allowed": [],
+    "context": "Close dialog without loss",
+    "avoid": "বাতিল when no cancellation",
+    "example": "বার্তা বন্ধ করুন",
+    "status": "hypothesis",
+    "reviewer": "Confirm with native users and product glossary"
+  },
+  "saas.password": {
+    "english": "Password",
+    "preferred": "পাসওয়ার্ড",
+    "allowed": [
+      "Password"
+    ],
+    "context": "Authentication",
+    "avoid": "PIN",
+    "example": "পাসওয়ার্ড দিন",
+    "status": "hypothesis",
+    "reviewer": "Confirm with native users and product glossary"
+  },
+  "fintech.pin": {
+    "english": "PIN",
+    "preferred": "PIN",
+    "allowed": [
+      "পিন"
+    ],
+    "context": "Code labels only. PIN is a distinct credential.",
+    "avoid": "Generic code without purpose",
+    "example": "PIN দিন",
+    "status": "hypothesis",
+    "reviewer": "Confirm with native users and product glossary"
+  }
+}

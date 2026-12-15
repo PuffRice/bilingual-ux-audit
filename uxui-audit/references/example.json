@@ -1,0 +1,424 @@
+{
+  "build": "fixture-v1",
+  "fixture": "wallet-100",
+  "product": {
+    "audience": "Bilingual test wallet users",
+    "domain": "fintech",
+    "critical_tasks": [
+      "preview"
+    ]
+  },
+  "localization": {
+    "locales": [
+      "en",
+      "bn-BD"
+    ],
+    "allow_code_switching": true
+  },
+  "scope": {
+    "base_url": "http://127.0.0.1:4173",
+    "allowed_origins": [
+      "http://127.0.0.1:4173"
+    ],
+    "viewports": [
+      {
+        "width": 360,
+        "height": 800
+      },
+      {
+        "width": 1280,
+        "height": 900
+      }
+    ],
+    "roles": [
+      "guest"
+    ],
+    "test_environment": true,
+    "allowed_actions": [
+      "fill #amount",
+      "click #preview",
+      "click #switch",
+      "press #preview Tab",
+      "reload",
+      "select #states"
+    ],
+    "discover": true,
+    "axe": true
+  },
+  "rules": {
+    "UX-001": {
+      "title": "Bangla heading clipped",
+      "dimension": 6,
+      "severity": 2,
+      "category": "layout",
+      "observation": "Bangla heading clipped",
+      "expected": "Let the heading wrap at its natural height.",
+      "impact": "The fixed height hides the review instruction and parts of glyphs.",
+      "recovery": "Resize or infer hidden text",
+      "rationale": "The fixed height hides the review instruction and parts of glyphs. Let the heading wrap at its natural height.",
+      "alternative": "Preserve the current interaction where it meets the same requirement.",
+      "remediation": "Let the heading wrap at its natural height.",
+      "constraints": "Synthetic preview only. Preserve amount, locale choice and permissions.",
+      "source": "tests/fixtures/index.html #title",
+      "acceptance": "Let the heading wrap at its natural height. Meet required result below on mobile and desktop.",
+      "tests": "Replay start in both languages and inspect the matched screenshots.",
+      "priority": "Next iteration",
+      "references": [
+        [
+          "Bengali",
+          "8.4 Baselines, line height, etc."
+        ]
+      ]
+    },
+    "UX-002": {
+      "title": "Balance key exposed",
+      "dimension": 4,
+      "severity": 3,
+      "category": "copy",
+      "observation": "Balance key exposed",
+      "expected": "Resolve the localized balance with the same amount.",
+      "impact": "A resource identifier hides the available amount, forcing users to guess.",
+      "recovery": "Check balance elsewhere",
+      "rationale": "A resource identifier hides the available amount, forcing users to guess. Resolve the localized balance with the same amount.",
+      "alternative": "Preserve the current interaction where it meets the same requirement.",
+      "remediation": "Resolve the localized balance with the same amount.",
+      "constraints": "Synthetic preview only. Preserve amount, locale choice and permissions.",
+      "source": "tests/fixtures/index.html #key",
+      "acceptance": "Resolve the localized balance with the same amount. Meet required result below on mobile and desktop.",
+      "tests": "Replay start in both languages and inspect the matched screenshots.",
+      "priority": "Before release",
+      "references": [
+        [
+          "Nielsen",
+          "2 Real world"
+        ]
+      ]
+    },
+    "UX-003": {
+      "title": "Switch clears amount",
+      "dimension": 9,
+      "severity": 3,
+      "category": "behavior",
+      "observation": "Switch clears amount",
+      "expected": "Preserve the draft string when rendering the other locale.",
+      "impact": "Switching language forces users to recall and retype the amount.",
+      "recovery": "Retype amount",
+      "rationale": "Switching language forces users to recall and retype the amount. Preserve the draft string when rendering the other locale.",
+      "alternative": "Preserve the current interaction where it meets the same requirement.",
+      "remediation": "Preserve the draft string when rendering the other locale.",
+      "constraints": "Synthetic preview only. Preserve amount, locale choice and permissions.",
+      "source": "tests/fixtures/index.html #amount",
+      "acceptance": "Preserve the draft string when rendering the other locale. Meet required result below on mobile and desktop.",
+      "tests": "Replay switch in both languages and inspect the matched screenshots.",
+      "priority": "Before release",
+      "references": [
+        [
+          "Golden",
+          "8 Memory load"
+        ]
+      ]
+    },
+    "UX-L10N-004": {
+      "title": "Bangla digits rejected",
+      "dimension": 12,
+      "severity": 3,
+      "category": "behavior",
+      "observation": "Bangla digits rejected",
+      "expected": "Map Bengali digits to ASCII before the existing validation in this test wallet.",
+      "impact": "Supported local digits produce an avoidable validation error.",
+      "recovery": "Use ASCII digits",
+      "rationale": "Supported local digits produce an avoidable validation error. Map Bengali digits to ASCII before the existing validation in this test wallet.",
+      "alternative": "Preserve the current interaction where it meets the same requirement.",
+      "remediation": "Map Bengali digits to ASCII before the existing validation in this test wallet.",
+      "constraints": "Synthetic preview only. Preserve amount, locale choice and permissions.",
+      "source": "tests/fixtures/index.html #result",
+      "acceptance": "Map Bengali digits to ASCII before the existing validation in this test wallet. Meet required result below on mobile and desktop.",
+      "tests": "Replay digits in both languages and inspect the matched screenshots.",
+      "priority": "Before release",
+      "references": [
+        [
+          "Golden",
+          "5 Error prevention"
+        ]
+      ]
+    },
+    "UX-005": {
+      "title": "Balance translated as equilibrium",
+      "dimension": 4,
+      "severity": 2,
+      "category": "copy",
+      "observation": "Balance translated as equilibrium",
+      "expected": "Describe the shortfall using account terminology.",
+      "impact": "The warning may obscure why the amount is too high.",
+      "recovery": "Ask for clarification",
+      "rationale": "The warning may obscure why the amount is too high. Describe the shortfall using account terminology.",
+      "alternative": "Other locally understood wording may work.",
+      "remediation": "Describe the shortfall using account terminology.",
+      "constraints": "Synthetic preview only. Preserve amount, locale choice and permissions.",
+      "source": "tests/fixtures/index.html #result",
+      "acceptance": "Describe the shortfall using account terminology. Meet required result below on mobile and desktop.",
+      "tests": "Replay shortfall in both languages and inspect the matched screenshots.",
+      "priority": "Next iteration",
+      "references": [
+        [
+          "Nielsen",
+          "9 Recovery"
+        ]
+      ],
+      "confidence": "medium",
+      "review": "Native-speaker review required before changing copy."
+    },
+    "UX-006": {
+      "title": "Tab skips Help",
+      "dimension": 2,
+      "severity": 3,
+      "category": "behavior",
+      "observation": "Tab skips Help",
+      "expected": "Use a native button and check dialog focus and return.",
+      "impact": "The pointer-only help trigger leaves keyboard users without this action.",
+      "recovery": "Use a pointer if available",
+      "rationale": "The pointer-only help trigger leaves keyboard users without this action. Use a native button and check dialog focus and return.",
+      "alternative": "Preserve the current interaction where it meets the same requirement.",
+      "remediation": "Use a native button and check dialog focus and return.",
+      "constraints": "Synthetic preview only. Preserve amount, locale choice and permissions.",
+      "source": "tests/fixtures/index.html #help",
+      "acceptance": "Use a native button and check dialog focus and return. Meet required result below on mobile and desktop.",
+      "tests": "Replay keyboard in both languages and inspect the matched screenshots.",
+      "priority": "Before release",
+      "references": [
+        [
+          "WCAG",
+          "2.1.1 Keyboard"
+        ]
+      ]
+    },
+    "UX-007": {
+      "title": "Low contrast hint",
+      "dimension": 2,
+      "severity": 2,
+      "category": "layout",
+      "observation": "Low contrast hint",
+      "expected": "Use a token meeting 4.5 to 1 for this normal text.",
+      "impact": "Small gray text on white makes the code hint difficult to distinguish.",
+      "recovery": "Requires increased contrast",
+      "rationale": "Small gray text on white makes the code hint difficult to distinguish. Use a token meeting 4.5 to 1 for this normal text.",
+      "alternative": "Preserve the current interaction where it meets the same requirement.",
+      "remediation": "Use a token meeting 4.5 to 1 for this normal text.",
+      "constraints": "Synthetic preview only. Preserve amount, locale choice and permissions.",
+      "source": "tests/fixtures/index.html #hint",
+      "acceptance": "Use a token meeting 4.5 to 1 for this normal text. Meet required result below on mobile and desktop.",
+      "tests": "Replay start in both languages and inspect the matched screenshots.",
+      "priority": "Next iteration",
+      "references": [
+        [
+          "WCAG",
+          "1.4.3 Contrast (Minimum)"
+        ]
+      ]
+    }
+  },
+  "journeys": [
+    {
+      "id": "preview",
+      "path": "/",
+      "steps": [
+        {
+          "id": "start",
+          "checks": [
+            {
+              "rule": "UX-001",
+              "selector": "#title",
+              "kind": "fits"
+            },
+            {
+              "rule": "UX-002",
+              "selector": "#key",
+              "kind": "text",
+              "expected": {
+                "en": "Balance ৳100",
+                "bn-BD": "ব্যালেন্স ৳১০০"
+              }
+            },
+            {
+              "rule": "UX-007",
+              "selector": "#hint",
+              "kind": "contrast"
+            }
+          ]
+        },
+        {
+          "id": "keyboard",
+          "actions": [
+            {
+              "op": "press",
+              "selector": "#preview",
+              "value": "Tab"
+            }
+          ],
+          "checks": [
+            {
+              "rule": "UX-006",
+              "selector": "#help",
+              "kind": "focus"
+            }
+          ]
+        },
+        {
+          "id": "digits",
+          "actions": [
+            {
+              "op": "fill",
+              "selector": "#amount",
+              "value": "৫০"
+            },
+            {
+              "op": "click",
+              "selector": "#preview"
+            }
+          ],
+          "checks": [
+            {
+              "rule": "UX-L10N-004",
+              "selector": "#result",
+              "kind": "text",
+              "expected": {
+                "en": "Draft ready",
+                "bn-BD": "খসড়া প্রস্তুত"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shortfall",
+          "actions": [
+            {
+              "op": "fill",
+              "selector": "#amount",
+              "value": "150"
+            },
+            {
+              "op": "click",
+              "selector": "#preview"
+            }
+          ],
+          "checks": [
+            {
+              "rule": "UX-005",
+              "selector": "#result",
+              "kind": "text",
+              "expected": {
+                "en": "Insufficient balance",
+                "bn-BD": "আপনার অ্যাকাউন্টে পর্যাপ্ত টাকা নেই।"
+              }
+            }
+          ]
+        },
+        {
+          "id": "switch",
+          "actions": [
+            {
+              "op": "fill",
+              "selector": "#amount",
+              "value": "50"
+            },
+            {
+              "op": "click",
+              "selector": "#switch"
+            }
+          ],
+          "checks": [
+            {
+              "rule": "UX-003",
+              "selector": "#amount",
+              "kind": "value",
+              "expected": "50"
+            }
+          ]
+        },
+        {
+          "id": "persist",
+          "actions": [
+            {
+              "op": "reload"
+            }
+          ],
+          "checks": [
+            {
+              "rule": "switch-language",
+              "selector": "html",
+              "kind": "lang",
+              "expected": {
+                "en": "bn-BD",
+                "bn-BD": "en"
+              }
+            }
+          ]
+        },
+        {
+          "id": "loading",
+          "state": "simulated loading",
+          "actions": [
+            {
+              "op": "select",
+              "selector": "#states",
+              "value": "loading"
+            }
+          ],
+          "checks": [
+            {
+              "rule": "state-loading",
+              "selector": "#status",
+              "kind": "text",
+              "expected": "loading"
+            }
+          ]
+        },
+        {
+          "id": "empty",
+          "state": "simulated empty",
+          "actions": [
+            {
+              "op": "select",
+              "selector": "#states",
+              "value": "empty"
+            }
+          ],
+          "checks": [
+            {
+              "rule": "state-empty",
+              "selector": "#status",
+              "kind": "text",
+              "expected": "empty"
+            }
+          ]
+        },
+        {
+          "id": "error",
+          "state": "simulated error",
+          "actions": [
+            {
+              "op": "select",
+              "selector": "#states",
+              "value": "error"
+            }
+          ],
+          "checks": [
+            {
+              "rule": "state-error",
+              "selector": "#status",
+              "kind": "text",
+              "expected": "error"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "strengths": [
+    "Visible language choices use native labels. The preview is separate from any actual transfer."
+  ],
+  "walkthrough": [
+    "Preview • Goal is to check a draft. A labeled amount input and Preview button signal the next step. Local digits lead to an error instead of progress. Comprehension needs user testing.",
+    "Switch • Native labels identify the destination language. Recheck the draft and language after switching and reload. Retyping is a risk for users who rely on memory."
+  ]
+}

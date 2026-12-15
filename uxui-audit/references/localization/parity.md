@@ -1,0 +1,7 @@
+# Language evidence
+
+Inventory runtime picker, resource keys, rendered scripts and document language. Distinguish a mixed string from a mixed application. Validate against product overrides by concept ID in ../glossary.json. Brand, user text, OTP and sanctioned loanwords may be intentional. Compare zero, one, many and missing interpolation values, literal placeholders and fallback routes. Compare outcomes against user intent in each language without making English authoritative.
+
+Pair on stable journey, step, starting locale cohort, role, fixture, route, state and viewport. Inspect signals.lang after switches. Match translated paths manually using the same logical route. Track pass, fail, partial, not tested and not applicable with reasons. Separate unavailable permissions, notifications, receipts, validation and task loss from copy issues. Switch during input, navigate away and back, reload and re-login with authorized test accounts. Verify language labels and metadata on the page and substantial passages (Lang, WCAG 3.1.1/2 including proper-name and technical-term exceptions). Check accessible names, actual speech output and live status announcements separately.
+
+Escalate register, unfamiliar financial terms and cultural judgments to a native reviewer. Record concept, screenshot, task, alternatives, intended audience, decision, reviewer and date. Test comprehension with representative users before generalizing.

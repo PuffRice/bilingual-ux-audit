@@ -1,0 +1,396 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:uxui:config:1",
+  "type": "object",
+  "properties": {
+    "product": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "market": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audience": {
+          "type": "string",
+          "minLength": 1
+        },
+        "critical_tasks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "audience"
+      ]
+    },
+    "localization": {
+      "type": "object",
+      "properties": {
+        "locales": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "default_locale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "allow_code_switching": {
+          "type": "boolean"
+        },
+        "bangla_style": {
+          "type": "string",
+          "minLength": 1
+        },
+        "numeral_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "glossary": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "locales"
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "base_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "allowed_origins": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "viewports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "width",
+              "height"
+            ]
+          },
+          "minItems": 1
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "max_routes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_actions_per_journey": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_duration_minutes": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "allow_mutation": {
+          "type": "boolean"
+        },
+        "allowed_actions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "allowed_paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "discover": {
+          "type": "boolean"
+        },
+        "mask": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "scale": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "axe": {
+          "type": "boolean"
+        },
+        "test_environment": {
+          "type": "boolean"
+        },
+        "sitemap": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identities": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "base_url",
+        "allowed_origins",
+        "viewports",
+        "roles"
+      ]
+    },
+    "output": {
+      "type": "object",
+      "properties": {
+        "directory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "report_language": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": []
+    },
+    "journeys": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "preconditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "enum": [
+                    "click",
+                    "fill",
+                    "select",
+                    "press",
+                    "back",
+                    "forward",
+                    "reload",
+                    "wait",
+                    "offline",
+                    "online"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "value": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "op"
+              ]
+            },
+            "minItems": 1
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "state": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "actions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "op": {
+                        "enum": [
+                          "click",
+                          "fill",
+                          "select",
+                          "press",
+                          "back",
+                          "forward",
+                          "reload",
+                          "wait",
+                          "offline",
+                          "online"
+                        ]
+                      },
+                      "selector": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "op"
+                    ]
+                  },
+                  "minItems": 1
+                },
+                "checks": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "rule": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "selector": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "kind": {
+                        "enum": [
+                          "text",
+                          "value",
+                          "fits",
+                          "focus",
+                          "contrast",
+                          "visible",
+                          "enabled",
+                          "lang"
+                        ]
+                      },
+                      "expected": {},
+                      "locales": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "minItems": 1
+                      }
+                    },
+                    "required": [
+                      "rule",
+                      "selector",
+                      "kind"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "minItems": 1
+          },
+          "cleanup": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "enum": [
+                    "click",
+                    "fill",
+                    "select",
+                    "press",
+                    "back",
+                    "forward",
+                    "reload",
+                    "wait",
+                    "offline",
+                    "online"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "value": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "op"
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "path",
+          "steps"
+        ]
+      },
+      "minItems": 1
+    },
+    "build": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rules": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "scope",
+    "localization",
+    "product"
+  ]
+}

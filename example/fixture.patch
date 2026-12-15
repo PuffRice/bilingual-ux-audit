@@ -1,0 +1,14 @@
+--- a/index.html
++++ b/index.html
+@@ -29,9 +29,9 @@
+  $('preview').textContent=bn?'যাচাই করুন':'Preview'
+  $('status').textContent=bn?'কোড ১২৩–456 · ২টি অনুরোধ':'Code ১২৩–456 · 2 requests'
+ }
+-$('switch').onclick=()=>{bn=!bn;localStorage.lang=bn?'bn-BD':'en';$('amount').value='';render()}
++$('switch').onclick=()=>{bn=!bn;localStorage.lang=bn?'bn-BD':'en';render()}
+ $('preview').onclick=()=>{
+- const n=$('amount').value
++ const n=$('amount').value.replace(/[০-৯]/g,d=>String(d.charCodeAt(0)-0x9e6))
+  $('result').textContent=!/^\d+$/.test(n)?(bn?'সঠিক সংখ্যা লিখুন':'Enter digits'):Number(n)>100?(bn?'অপর্যাপ্ত ভারসাম্য':'Insufficient balance'):(bn?'খসড়া প্রস্তুত':'Draft ready')
+ }
+ render()

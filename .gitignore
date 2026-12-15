@@ -12,3 +12,8 @@ storageState.json
 # OS / editor
 .DS_Store
 *.swp
+
+ux-audits/
+dist/
+.env*
+*.storage.json

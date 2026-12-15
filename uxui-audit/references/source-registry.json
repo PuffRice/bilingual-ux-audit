@@ -1,0 +1,417 @@
+{
+  "version": "2026-12-14.1",
+  "rights": "Links and original notes only. No redistribution rights assumed for linked works.",
+  "sources": [
+    {
+      "id": "Golden",
+      "title": "Eight Golden Rules",
+      "author": "Ben Shneiderman",
+      "url": "https://www.cs.umd.edu/users/ben/goldenrules.html",
+      "edition": "Web snapshot",
+      "sections": [
+        "1 Consistency",
+        "3 Feedback",
+        "4 Closure",
+        "5 Error prevention",
+        "6 Reversal",
+        "8 Memory load"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Context dependent. Validate with users.",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Nielsen",
+      "title": "10 Usability Heuristics",
+      "author": "Jakob Nielsen",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "edition": "Web snapshot",
+      "sections": [
+        "1 Visibility",
+        "2 Real world",
+        "4 Consistency",
+        "5 Error prevention",
+        "9 Recovery"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Context dependent. Validate with users.",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Bengali",
+      "title": "Bengali Script Resources",
+      "author": "W3C",
+      "url": "https://www.w3.org/TR/beng-lreq/",
+      "edition": "Web snapshot",
+      "sections": [
+        "8.4 Baselines, line height, etc."
+      ],
+      "type": "platform convention",
+      "limitations": "Layout research pointer only. Inspect actual fonts.",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "WCAG",
+      "title": "WCAG 2.2",
+      "author": "W3C",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "edition": "Web snapshot",
+      "sections": [
+        "1.4.3 Contrast (Minimum)",
+        "2.1.1 Keyboard",
+        "1.4.10 Reflow",
+        "3.3.1 Error Identification",
+        "3.1.1 Language of Page",
+        "3.1.2 Language of Parts",
+        "4.1.2 Name, Role, Value",
+        "2.4.7 Focus Visible",
+        "4.1.3 Status Messages",
+        "2.5.8 Target Size (Minimum)"
+      ],
+      "type": "normative requirement",
+      "limitations": "Apply level and exceptions. Manual checks required.",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Lang",
+      "title": "Declaring language in HTML",
+      "author": "W3C",
+      "url": "https://www.w3.org/International/questions/qa-html-language-declarations",
+      "edition": "Web snapshot",
+      "sections": [
+        "html and lang"
+      ],
+      "type": "platform convention",
+      "limitations": "Context dependent. Validate with users.",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "BCP47",
+      "title": "Tags for Identifying Languages",
+      "author": "IETF",
+      "url": "https://www.rfc-editor.org/info/bcp47",
+      "edition": "Web snapshot",
+      "sections": [
+        "RFC 5646 and 4647"
+      ],
+      "type": "normative requirement",
+      "limitations": "Tag syntax and matching only",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "UAX29",
+      "title": "Unicode Text Segmentation",
+      "author": "Unicode Consortium",
+      "url": "https://unicode.org/reports/tr29/",
+      "edition": "Web snapshot",
+      "sections": [
+        "Grapheme Cluster Boundaries"
+      ],
+      "type": "normative requirement",
+      "limitations": "Default segmentation allows tailoring",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "CLDR",
+      "title": "Number & Currency formats",
+      "author": "Unicode Consortium",
+      "url": "https://cldr.unicode.org/translation/number-currency-formats",
+      "edition": "Web snapshot",
+      "sections": [
+        "Number patterns"
+      ],
+      "type": "platform convention",
+      "limitations": "Context dependent. Validate with users.",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "ICU",
+      "title": "Formatting Messages",
+      "author": "Unicode",
+      "url": "https://unicode-org.github.io/icu/userguide/format_parse/messages/",
+      "edition": "Web snapshot",
+      "sections": [
+        "Complex Argument Types"
+      ],
+      "type": "platform convention",
+      "limitations": "Context dependent. Validate with users.",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Understanding0",
+      "title": "Understanding contrast-minimum",
+      "author": "W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "edition": "Web snapshot",
+      "sections": [
+        "Intent"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Informative WCAG 2.2 explanation",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Understanding1",
+      "title": "Understanding keyboard",
+      "author": "W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+      "edition": "Web snapshot",
+      "sections": [
+        "Intent"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Informative WCAG 2.2 explanation",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Understanding2",
+      "title": "Understanding reflow",
+      "author": "W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "edition": "Web snapshot",
+      "sections": [
+        "Intent"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Informative WCAG 2.2 explanation",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Understanding3",
+      "title": "Understanding error-identification",
+      "author": "W3C",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
+      "edition": "Web snapshot",
+      "sections": [
+        "Intent"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Informative WCAG 2.2 explanation",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Laws0",
+      "title": "fittss-law",
+      "author": "Jon Yablonski",
+      "url": "https://lawsofux.com/fittss-law/",
+      "edition": "Web snapshot",
+      "sections": [
+        "Overview"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Secondary summary only",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Laws1",
+      "title": "hicks-law",
+      "author": "Jon Yablonski",
+      "url": "https://lawsofux.com/hicks-law/",
+      "edition": "Web snapshot",
+      "sections": [
+        "Overview"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Secondary summary only",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "Norman",
+      "title": "The Design of Everyday Things",
+      "author": "Don Norman",
+      "edition": "2013 revised",
+      "sections": [
+        "Book description"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Publisher overview only. Do not attribute detailed guidance or requirements to unseen chapters.",
+      "status": "verified",
+      "accessed": "2026-12-14",
+      "url": "https://mitpress.mit.edu/9780262525671/the-design-of-everyday-things/"
+    },
+    {
+      "id": "Krug",
+      "title": "Don't Make Me Think, Revisited",
+      "author": "Steve Krug",
+      "isbn": "9780321965516",
+      "edition": "2014 third",
+      "sections": [
+        "Contents — Designing navigation"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Publisher overview only. Do not attribute detailed guidance or requirements to unseen chapters.",
+      "status": "verified",
+      "accessed": "2026-12-14",
+      "url": "https://www.peachpit.com/content/images/9780321965516/samplepages/0321965515.pdf"
+    },
+    {
+      "id": "Interfaces",
+      "title": "Designing Interfaces",
+      "author": "Tidwell et al.",
+      "isbn": "9781492051961",
+      "edition": "third",
+      "sections": [
+        "pending"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "Face",
+      "title": "About Face",
+      "author": "Cooper et al.",
+      "isbn": "9781118766576",
+      "edition": "fourth",
+      "sections": [
+        "pending"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "ISO11",
+      "title": "ISO 9241-11",
+      "author": "ISO",
+      "url": "https://www.iso.org/standard/63500.html",
+      "edition": "2018",
+      "sections": [
+        "Abstract"
+      ],
+      "type": "normative requirement",
+      "limitations": "Publisher overview only. Do not attribute detailed guidance or requirements to unseen chapters.",
+      "status": "verified",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "ISO110",
+      "title": "ISO 9241-110",
+      "author": "ISO",
+      "url": "https://www.iso.org/standard/75258.html",
+      "edition": "2020",
+      "sections": [
+        "pending"
+      ],
+      "type": "normative requirement",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "Fitts",
+      "title": "Information capacity of the human motor system",
+      "author": "Fitts",
+      "url": "https://doi.org/10.1037/h0055392",
+      "edition": "1954",
+      "sections": [
+        "pending"
+      ],
+      "type": "empirical study",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "Hick",
+      "title": "On the rate of gain of information",
+      "author": "Hick",
+      "url": "https://doi.org/10.1080/17470215208416600",
+      "edition": "1952",
+      "sections": [
+        "pending"
+      ],
+      "type": "empirical study",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "Hyman",
+      "title": "Stimulus information as a determinant of reaction time",
+      "author": "Hyman",
+      "url": "https://doi.org/10.1037/h0056940",
+      "edition": "1953",
+      "sections": [
+        "pending"
+      ],
+      "type": "empirical study",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "Baymard",
+      "title": "Checkout research",
+      "author": "Baymard",
+      "url": "https://baymard.com/research",
+      "edition": "Web snapshot",
+      "sections": [
+        "pending"
+      ],
+      "type": "empirical study",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "Apple",
+      "title": "Human Interface Guidelines",
+      "author": "Apple",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/",
+      "edition": "Web snapshot",
+      "sections": [
+        "pending"
+      ],
+      "type": "platform convention",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "Material",
+      "title": "Material Design",
+      "author": "Google",
+      "url": "https://m3.material.io/",
+      "edition": "Web snapshot",
+      "sections": [
+        "pending"
+      ],
+      "type": "platform convention",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    },
+    {
+      "id": "Academy",
+      "title": "Spelling and local terminology research needed",
+      "author": "Bangla Academy",
+      "url": "https://banglaacademy.gov.bd/",
+      "edition": "Web snapshot",
+      "sections": [
+        "pending"
+      ],
+      "type": "expert heuristic",
+      "limitations": "Locator or full text unverified. Do not cite.",
+      "status": "pending",
+      "accessed": null
+    }
+  ]
+}
